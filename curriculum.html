@@ -300,6 +300,16 @@
                 font-size: 0.98rem;
                 overflow-wrap: anywhere;
             }
+            .session-text a {
+                color: var(--teal);
+                font-weight: 500;
+                text-decoration: underline;
+                text-decoration-thickness: 1px;
+                text-underline-offset: 2px;
+            }
+            .session-text a:hover {
+                text-decoration-thickness: 2px;
+            }
             .gate {
                 margin-top: 1.1rem;
                 padding: 0.95rem 1rem;
@@ -411,9 +421,8 @@
                 <p class="eyebrow">The Schedule</p>
                 <h1 id="count-line" class="count-line">…</h1>
                 <p class="lede">
-                    Two strands in lockstep: math 📐 and code 💻. Alternate
-                    sittings while both have material; when one runs dry, the
-                    other carries on.
+                    Two strands in lockstep: math 📐 and code 💻. Video titles
+                    are links to YouTube.
                 </p>
                 <div
                     class="progress-track"
@@ -448,11 +457,11 @@
                 {
                     n: 1,
                     icon: "🧭",
-                    title: "Foundations",
-                    gate: "A deployed full-stack app. The Go API from Let's Go Further is wired to a Next.js 16 or TanStack Start + Tailwind front end. It lists, filters, sorts and paginates records. Sign-up, activation and login work. Actions show or hide by permission. CORS and errors are handled cleanly. It runs on a phone against the deployed API.",
+                    title: "Precalculus, Go & Frontend",
+                    gate: "A deployed full-stack app. The Go API from Let's Go Further is wired to a TanStack Start + Tailwind front end. It lists, filters, sorts and paginates records. Sign-up, activation and login work. Actions show or hide by permission. CORS and errors are handled cleanly. It runs on a phone against the deployed API.",
                     sections: [
                         {
-                            title: null,
+                            title: "Phase 1 — Axler pairs with Go",
                             sessions: [
                                 [
                                     "1.01",
@@ -462,7 +471,7 @@
                                 [
                                     "1.02",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 1–2: Hello, World!; Objects, Types, and Values",
+                                    '<a href="https://www.youtube.com/watch?v=V-lI7AmusGs" target="_blank" rel="noopener">Go Programming - Full Course</a>',
                                 ],
                                 [
                                     "1.03",
@@ -472,7 +481,7 @@
                                 [
                                     "1.04",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 3: Computation",
+                                    "Let's Go — Ch. 1–2: Introduction; Foundations",
                                 ],
                                 [
                                     "1.05",
@@ -482,7 +491,7 @@
                                 [
                                     "1.06",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 4: Errors!",
+                                    "Let's Go — Ch. 3–4: Configuration and Error Handling; Database-Driven Responses",
                                 ],
                                 [
                                     "1.07",
@@ -492,7 +501,7 @@
                                 [
                                     "1.08",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 5: Writing a Program",
+                                    "Let's Go — Ch. 5–6: Dynamic HTML Templates; Middleware",
                                 ],
                                 [
                                     "1.09",
@@ -502,7 +511,7 @@
                                 [
                                     "1.10",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 6: Completing a Program",
+                                    "Let's Go — Ch. 7–8: Processing Forms; Stateful HTTP",
                                 ],
                                 [
                                     "1.11",
@@ -512,7 +521,7 @@
                                 [
                                     "1.12",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 7: Technicalities: Functions, etc.",
+                                    "Let's Go — Ch. 9–10: Server and Security Improvements; User Authentication",
                                 ],
                                 [
                                     "1.13",
@@ -522,7 +531,7 @@
                                 [
                                     "1.14",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 8: Technicalities: Classes, etc.",
+                                    "Let's Go — Ch. 11–12: Using Request Context; File Embedding",
                                 ],
                                 [
                                     "1.15",
@@ -532,7 +541,7 @@
                                 [
                                     "1.16",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 9: Input and Output Streams",
+                                    "Let's Go — Ch. 13–14: Testing; Conclusion",
                                 ],
                                 [
                                     "1.17",
@@ -542,7 +551,7 @@
                                 [
                                     "1.18",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 10–11: A Display Model; Graphics Classes",
+                                    "Let's Go Further — Ch. 1–3: Introduction; Getting Started; Sending JSON Responses",
                                 ],
                                 [
                                     "1.19",
@@ -552,7 +561,7 @@
                                 [
                                     "1.20",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 12–13: Class Design; Graphing Functions and Data",
+                                    "Let's Go Further — Ch. 4–6: Parsing JSON Requests; Database Setup; SQL Migrations",
                                 ],
                                 [
                                     "1.21",
@@ -562,7 +571,7 @@
                                 [
                                     "1.22",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 14: Graphical User Interfaces",
+                                    "Let's Go Further — Ch. 7–9: CRUD Operations; Advanced CRUD; Filtering, Sorting, and Pagination",
                                 ],
                                 [
                                     "1.23",
@@ -572,7 +581,7 @@
                                 [
                                     "1.24",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 15: Vector and Free Store",
+                                    "Let's Go Further — Ch. 10–12: Rate Limiting; Graceful Shutdown; User Model Setup and Registration",
                                 ],
                                 [
                                     "1.25",
@@ -582,7 +591,7 @@
                                 [
                                     "1.26",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 16: Arrays, Pointers, and References",
+                                    "Let's Go Further — Ch. 13–15: Sending Emails; User Activation; Authentication",
                                 ],
                                 [
                                     "1.27",
@@ -592,7 +601,7 @@
                                 [
                                     "1.28",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 17: Essential Operations",
+                                    "Let's Go Further — Ch. 16–18: Permission-Based Authorization; Cross-Origin Requests; Metrics",
                                 ],
                                 [
                                     "1.29",
@@ -602,8 +611,13 @@
                                 [
                                     "1.30",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 18: Templates and Exceptions",
+                                    "Let's Go Further — Ch. 19–21: Building, Versioning, and Quality Control; Deployment and Hosting; Appendices",
                                 ],
+                            ],
+                        },
+                        {
+                            title: "Phase 2 — Axler pairs with the frontend",
+                            sessions: [
                                 [
                                     "1.31",
                                     "math",
@@ -612,7 +626,7 @@
                                 [
                                     "1.32",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 19: Containers and Iterators",
+                                    '<a href="https://www.youtube.com/watch?v=9aTRnV6g0eQ" target="_blank" rel="noopener">Learn React With This One Project</a>',
                                 ],
                                 [
                                     "1.33",
@@ -622,7 +636,7 @@
                                 [
                                     "1.34",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 20: Maps and Sets",
+                                    '<a href="https://www.youtube.com/watch?v=Hu1dtgK_CkU" target="_blank" rel="noopener">React Query Tutorial 2026 (TanStack v5 + Router)</a>',
                                 ],
                                 [
                                     "1.35",
@@ -632,7 +646,7 @@
                                 [
                                     "1.36",
                                     "code",
-                                    "Stroustrup, PPP3 — Ch. 21: Algorithms",
+                                    '<a href="https://www.youtube.com/watch?v=Ab01W6h4Giw" target="_blank" rel="noopener">TanStack Router - How to Become a Routing God in React</a>',
                                 ],
                                 [
                                     "1.37",
@@ -642,7 +656,7 @@
                                 [
                                     "1.38",
                                     "code",
-                                    "Learn Go with Tests — Go fundamentals: Hello, World to Maps",
+                                    '<a href="https://www.youtube.com/watch?v=qSR6UeSKnT0" target="_blank" rel="noopener">The Ultimate React Form Architecture (TanStack Form + Zod + Shadcn)</a>',
                                 ],
                                 [
                                     "1.39",
@@ -652,8 +666,13 @@
                                 [
                                     "1.40",
                                     "code",
-                                    "Learn Go with Tests — Interfaces, mocking, and concurrency",
+                                    '<a href="https://www.youtube.com/watch?v=yP4k5fsPMqs" target="_blank" rel="noopener">Full Stack App EP 02: Frontend Setup for React App (Without Framework)</a>',
                                 ],
+                            ],
+                        },
+                        {
+                            title: "Phase 3 — Axler finale",
+                            sessions: [
                                 [
                                     "1.41",
                                     "math",
@@ -661,142 +680,52 @@
                                 ],
                                 [
                                     "1.42",
-                                    "code",
-                                    "Learn Go with Tests — Reflection, context, and generics",
-                                ],
-                                [
-                                    "1.43",
                                     "math",
                                     "Axler, Precalculus — 7.1–7.2: Polar Coordinates; Vectors",
                                 ],
                                 [
-                                    "1.44",
-                                    "code",
-                                    "Learn Go with Tests — Files, templates, and acceptance testing",
-                                ],
-                                [
-                                    "1.45",
+                                    "1.43",
                                     "math",
                                     "Axler, Precalculus — 7.3–7.4: Complex Numbers; The Complex Plane",
                                 ],
+                            ],
+                        },
+                        {
+                            title: "Gate build",
+                            sessions: [
                                 [
-                                    "1.46",
-                                    "code",
-                                    "Learn Go with Tests — HTTP server, JSON, and command-line structure",
-                                ],
-                                [
-                                    "1.47",
-                                    "code",
-                                    "Learn Go with Tests — WebSockets, OS exec, error types, and handlers",
-                                ],
-                                [
-                                    "1.48",
-                                    "code",
-                                    "Let's Go — Ch. 1–2: Introduction; Foundations",
-                                ],
-                                [
-                                    "1.49",
-                                    "code",
-                                    "Let's Go — Ch. 3–4: Configuration and Error Handling; Database-Driven Responses",
-                                ],
-                                [
-                                    "1.50",
-                                    "code",
-                                    "Let's Go — Ch. 5–6: Dynamic HTML Templates; Middleware",
-                                ],
-                                [
-                                    "1.51",
-                                    "code",
-                                    "Let's Go — Ch. 7–8: Processing Forms; Stateful HTTP",
-                                ],
-                                [
-                                    "1.52",
-                                    "code",
-                                    "Let's Go — Ch. 9–10: Server and Security Improvements; User Authentication",
-                                ],
-                                [
-                                    "1.53",
-                                    "code",
-                                    "Let's Go — Ch. 11–12: Using Request Context; File Embedding",
-                                ],
-                                [
-                                    "1.54",
-                                    "code",
-                                    "Let's Go — Ch. 13–14: Testing; Conclusion",
-                                ],
-                                [
-                                    "1.55",
-                                    "code",
-                                    "Let's Go Further — Ch. 1–3: Introduction; Getting Started; Sending JSON Responses",
-                                ],
-                                [
-                                    "1.56",
-                                    "code",
-                                    "Let's Go Further — Ch. 4–6: Parsing JSON Requests; Database Setup; SQL Migrations",
-                                ],
-                                [
-                                    "1.57",
-                                    "code",
-                                    "Let's Go Further — Ch. 7–9: CRUD Operations; Advanced CRUD; Filtering, Sorting, and Pagination",
-                                ],
-                                [
-                                    "1.58",
-                                    "code",
-                                    "Let's Go Further — Ch. 10–12: Rate Limiting; Graceful Shutdown; User Model Setup and Registration",
-                                ],
-                                [
-                                    "1.59",
-                                    "code",
-                                    "Let's Go Further — Ch. 13–15: Sending Emails; User Activation; Authentication",
-                                ],
-                                [
-                                    "1.60",
-                                    "code",
-                                    "Let's Go Further — Ch. 16–18: Permission-Based Authorization; Cross-Origin Requests; Metrics",
-                                ],
-                                [
-                                    "1.61",
-                                    "code",
-                                    "Let's Go Further — Ch. 19–21: Building, Versioning, and Quality Control; Deployment and Hosting; Appendices",
-                                ],
-                                [
-                                    "1.62",
-                                    "code",
-                                    "UI Video 1 — Weather app with HTML/CSS/JS",
-                                ],
-                                [
-                                    "1.63",
-                                    "code",
-                                    "UI Video 2 — JS/TS quick start",
-                                ],
-                                [
-                                    "1.64",
-                                    "code",
-                                    "UI Video 3 — Tailwind CSS v4",
-                                ],
-                                ["1.65", "code", "UI Video 4 — React"],
-                                ["1.66", "code", "UI Video 5 — Next.js 16"],
-                                ["1.67", "code", "UI Video 6 — TanStack Start"],
-                                [
-                                    "1.68",
+                                    "1.44",
                                     "code",
                                     "Gate build — Scaffold and connect to the API",
                                 ],
                                 [
-                                    "1.69",
+                                    "1.45",
                                     "code",
                                     "Gate build — List, filter, sort, and paginate",
                                 ],
                                 [
-                                    "1.70",
+                                    "1.46",
                                     "code",
                                     "Gate build — Auth and permissions",
                                 ],
                                 [
-                                    "1.71",
+                                    "1.47",
                                     "code",
                                     "Gate build — Error handling, deploy, and phone test",
                                 ],
+                            ],
+                        },
+                        {
+                            title: "LeetCode",
+                            sessions: [
+                                ["1.48", "code", "LC Arrays &amp; Hashing 1"],
+                                ["1.49", "code", "LC Two Pointers 1"],
+                                ["1.50", "code", "LC Sliding Window 1"],
+                                ["1.51", "code", "LC Binary Search 1"],
+                                ["1.52", "code", "LC Stack 1"],
+                                ["1.53", "code", "LC Linked List 1"],
+                                ["1.54", "code", "LC Trees 1"],
+                                ["1.55", "code", "LC Heap 1"],
                             ],
                         },
                     ],
@@ -804,8 +733,8 @@
                 {
                     n: 2,
                     icon: "🧩",
-                    title: "Proofs, Data Structures & Network Code",
-                    gate: "A data-structures library built from Sedgewick, with unit tests and a README on trade-offs.",
+                    title: "Discrete Mathematics & Algorithms",
+                    gate: "A data-structures and algorithms library built from Sedgewick, with unit tests and a README on trade-offs. Stein problems for chapters 1–6 worked through.",
                     sections: [
                         {
                             title: null,
@@ -813,7 +742,7 @@
                                 [
                                     "2.01",
                                     "math",
-                                    "Epp, Discrete Mathematics — 2.4–2.5: Digital Logic Circuits; Number Systems and Circuits for Addition",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 3.1: Equivalence and Implication (Truth Tables; DeMorgan's Laws; Implication; If and Only If)",
                                 ],
                                 [
                                     "2.02",
@@ -823,7 +752,7 @@
                                 [
                                     "2.03",
                                     "math",
-                                    "Epp, Discrete Mathematics — 3.1: Predicates and Quantified Statements I",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 3.2: Variables and Quantifiers (Universes; Quantifiers; Standard Notation; Proving Quantified Statements)",
                                 ],
                                 [
                                     "2.04",
@@ -833,7 +762,7 @@
                                 [
                                     "2.05",
                                     "math",
-                                    "Epp, Discrete Mathematics — 3.2: Predicates and Quantified Statements II",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 3.3: Inference (Modus Ponens; Rules of Inference; Contrapositive; Proof by Contradiction)",
                                 ],
                                 [
                                     "2.06",
@@ -843,7 +772,7 @@
                                 [
                                     "2.07",
                                     "math",
-                                    "Epp, Discrete Mathematics — 3.3: Statements with Multiple Quantifiers",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 1.1: Basic Counting (Sum Principle; Product Principle; Two-Element Subsets)",
                                 ],
                                 [
                                     "2.08",
@@ -853,7 +782,7 @@
                                 [
                                     "2.09",
                                     "math",
-                                    "Epp, Discrete Mathematics — 3.4: Arguments with Quantified Statements",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 1.2: Lists, Permutations, and Subsets (Bijection Principle; k-Element Permutations; Counting Subsets)",
                                 ],
                                 [
                                     "2.10",
@@ -863,7 +792,7 @@
                                 [
                                     "2.11",
                                     "math",
-                                    "Epp, Discrete Mathematics — 4.1–4.2: Direct Proof and Counterexample I–II",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 1.3: Binomial Coefficients (Pascal's Triangle; Binomial Theorem; Labeling and Trinomial Coefficients)",
                                 ],
                                 [
                                     "2.12",
@@ -873,7 +802,7 @@
                                 [
                                     "2.13",
                                     "math",
-                                    "Epp, Discrete Mathematics — 4.3–4.4: Rational Numbers; Divisibility",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 1.4: Relations (What Is a Relation?; Functions as Relations; Properties; Equivalence Relations; Partial and Total Orders)",
                                 ],
                                 [
                                     "2.14",
@@ -883,7 +812,7 @@
                                 [
                                     "2.15",
                                     "math",
-                                    "Epp, Discrete Mathematics — 4.5–4.6: Division into Cases; Floor and Ceiling",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 1.5: Using Equivalence Relations in Counting (Symmetry Principle; Quotient Principle; Multisets; k-Element Multisets)",
                                 ],
                                 [
                                     "2.16",
@@ -893,7 +822,7 @@
                                 [
                                     "2.17",
                                     "math",
-                                    "Epp, Discrete Mathematics — 4.7–4.8: Contradiction and Contraposition; Two Famous Theorems",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 2.1: Cryptography and Modular Arithmetic (Private-Key; Public-Key; Arithmetic Modulo n; Addition and Multiplication mod n)",
                                 ],
                                 [
                                     "2.18",
@@ -903,7 +832,7 @@
                                 [
                                     "2.19",
                                     "math",
-                                    "Epp, Discrete Mathematics — 4.9–4.10: Handshake Theorem; Algorithms",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 2.2: Inverses and Greatest Common Divisors (Inverses mod n; Euclid's GCD Algorithm; Extended GCD; Computing Inverses)",
                                 ],
                                 [
                                     "2.20",
@@ -913,7 +842,7 @@
                                 [
                                     "2.21",
                                     "math",
-                                    "Epp, Discrete Mathematics — 5.1: Sequences",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 2.3: The RSA Cryptosystem I (Exponentiation mod n; Rules of Exponents; Fermat's Little Theorem)",
                                 ],
                                 [
                                     "2.22",
@@ -923,7 +852,7 @@
                                 [
                                     "2.23",
                                     "math",
-                                    "Epp, Discrete Mathematics — 5.2–5.3: Mathematical Induction I–II",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 2.3: The RSA Cryptosystem II (The RSA Cryptosystem; Chinese Remainder Theorem)",
                                 ],
                                 [
                                     "2.24",
@@ -933,7 +862,7 @@
                                 [
                                     "2.25",
                                     "math",
-                                    "Epp, Discrete Mathematics — 5.4–5.5: Strong Induction; Correctness of Algorithms",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 2.4: Details of the RSA Cryptosystem (Exponentiation in Practice; How Hard Is Factoring?; Finding Large Primes)",
                                 ],
                                 [
                                     "2.26",
@@ -943,7 +872,7 @@
                                 [
                                     "2.27",
                                     "math",
-                                    "Epp, Discrete Mathematics — 5.6–5.7: Recursively Defined Sequences; Solving Recurrences by Iteration",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 4.1: Mathematical Induction (Smallest Counterexamples; Principle; Strong Induction; Structural Induction)",
                                 ],
                                 [
                                     "2.28",
@@ -953,7 +882,7 @@
                                 [
                                     "2.29",
                                     "math",
-                                    "Epp, Discrete Mathematics — 5.8–5.9: Second-Order Recurrences; Structural Induction",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 4.2: Recursion, Recurrences, and Induction (Recursion; First-Order Linear Recurrences; Iterating; Geometric Series)",
                                 ],
                                 [
                                     "2.30",
@@ -963,7 +892,7 @@
                                 [
                                     "2.31",
                                     "math",
-                                    "Epp, Discrete Mathematics — 6.1: Set Theory: Definitions and the Element Method of Proof",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 4.3: Growth Rates I (Divide and Conquer Algorithms; Recursion Trees)",
                                 ],
                                 [
                                     "2.32",
@@ -973,7 +902,7 @@
                                 [
                                     "2.33",
                                     "math",
-                                    "Epp, Discrete Mathematics — 6.2–6.3: Properties of Sets; Disproofs and Algebraic Proofs",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 4.3: Growth Rates II (Three Different Behaviors)",
                                 ],
                                 [
                                     "2.34",
@@ -983,7 +912,7 @@
                                 [
                                     "2.35",
                                     "math",
-                                    "Epp, Discrete Mathematics — 6.4: Boolean Algebras, Russell's Paradox, Halting Problem",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 4.4: The Master Theorem (Master Theorem; Extending the Master Theorem)",
                                 ],
                                 [
                                     "2.36",
@@ -993,7 +922,7 @@
                                 [
                                     "2.37",
                                     "math",
-                                    "Epp, Discrete Mathematics — 7.1: Functions Defined on General Sets",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 4.5: More General Kinds of Recurrences (Recurrence Inequalities; Master Theorem for Inequalities; Further Wrinkles)",
                                 ],
                                 [
                                     "2.38",
@@ -1003,7 +932,7 @@
                                 [
                                     "2.39",
                                     "math",
-                                    "Epp, Discrete Mathematics — 7.2–7.3: One-to-One, Onto, Inverse; Composition",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 4.6: Recurrences and Selection I (Idea of Selection; Recursive Selection Algorithm)",
                                 ],
                                 [
                                     "2.40",
@@ -1013,180 +942,186 @@
                                 [
                                     "2.41",
                                     "math",
-                                    "Epp, Discrete Mathematics — 7.4: Cardinality and Computability",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 4.6: Recurrences and Selection II (Analysis; Uneven Divisions)",
                                 ],
                                 [
                                     "2.42",
                                     "code",
-                                    "Beej's Guide to C Programming — Hello, World; Variables and Statements; Functions",
+                                    "Sedgewick, Algorithms — Ch. 4.1: Undirected Graphs I (API, depth-first search)",
                                 ],
                                 [
                                     "2.43",
                                     "math",
-                                    "Epp, Discrete Mathematics — 8.1–8.2: Relations on Sets; Reflexivity, Symmetry, Transitivity",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 5.1: Introduction to Probability (Examples; Complementary Probabilities; Uniform Distribution)",
                                 ],
                                 [
                                     "2.44",
                                     "code",
-                                    "Beej's Guide to C Programming — Pointers; Arrays; Strings",
+                                    "Sedgewick, Algorithms — Ch. 4.1: Undirected Graphs II (breadth-first search, connected components)",
                                 ],
                                 [
                                     "2.45",
                                     "math",
-                                    "Epp, Discrete Mathematics — 8.3: Equivalence Relations",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 5.2: Unions and Intersections (Principle of Inclusion-Exclusion for Probability and Counting)",
                                 ],
                                 [
                                     "2.46",
                                     "code",
-                                    "Beej's Guide to C Programming — Structs; File I/O; typedef",
+                                    "Sedgewick, Algorithms — Ch. 4.2: Directed Graphs I (reachability, cycles, topological sort)",
                                 ],
                                 [
                                     "2.47",
                                     "math",
-                                    "Epp, Discrete Mathematics — 8.4: Modular Arithmetic and Cryptography",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 5.3: Conditional Probability and Independence (Bayes' Theorem; Independence; Tree Diagrams; Primality Testing)",
                                 ],
                                 [
                                     "2.48",
                                     "code",
-                                    "Beej's Guide to C Programming — Pointers II; Manual Memory Allocation; Scope",
+                                    "Sedgewick, Algorithms — Ch. 4.2: Directed Graphs II (strong components, applications)",
                                 ],
                                 [
                                     "2.49",
                                     "math",
-                                    "Epp, Discrete Mathematics — 8.5: Partial Order Relations",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 5.4: Random Variables (Binomial Probabilities; Expected Value; Indicator Random Variables)",
                                 ],
                                 [
                                     "2.50",
                                     "code",
-                                    "Beej's Guide to C Programming — Types II–IV; Conversions; Qualifiers and Specifiers",
+                                    "Sedgewick, Algorithms — Ch. 4.3: Minimum Spanning Trees I (Prim, Kruskal)",
                                 ],
                                 [
                                     "2.51",
                                     "math",
-                                    "Epp, Discrete Mathematics — 9.1–9.2: Introduction to Probability; Possibility Trees",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 5.5: Probability Calculations in Hashing (Expected Items per Location; Empty Locations; Collisions; Max Elements)",
                                 ],
                                 [
                                     "2.52",
                                     "code",
-                                    "Beej's Guide to C Programming — Multifile Projects; The Outside Environment; The C Preprocessor",
+                                    "Sedgewick, Algorithms — Ch. 4.3: Minimum Spanning Trees II (applications, analysis)",
                                 ],
                                 [
                                     "2.53",
                                     "math",
-                                    "Epp, Discrete Mathematics — 9.3–9.4: Addition Rule; Pigeonhole Principle",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 5.6: Conditional Expectations I (Running Times; Conditional Expected Values; Randomized Algorithms)",
                                 ],
                                 [
                                     "2.54",
                                     "code",
-                                    "Beej's Guide to C Programming — structs II; Characters and Strings II; enum; Pointers III",
+                                    "Sedgewick, Algorithms — Ch. 4.4: Shortest Paths I (Dijkstra, edge-weighted DAGs)",
                                 ],
                                 [
                                     "2.55",
                                     "math",
-                                    "Epp, Discrete Mathematics — 9.5–9.6: Combinations; r-Combinations with Repetition",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 5.6: Conditional Expectations II (Selection Revisited; QuickSort; RandomSelect Analysis)",
                                 ],
                                 [
                                     "2.56",
                                     "code",
-                                    "Beej's Guide to C Programming — Bitwise Operations; Variadic Functions; Locale; Unicode",
+                                    "Sedgewick, Algorithms — Ch. 4.4: Shortest Paths II (Bellman-Ford, applications)",
                                 ],
                                 [
                                     "2.57",
                                     "math",
-                                    "Epp, Discrete Mathematics — 9.7–9.8: Pascal's Formula; Probability Axioms and Expected Value",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 5.7: Probability Distributions and Variance",
                                 ],
                                 [
                                     "2.58",
                                     "code",
-                                    "Beej's Guide to C Programming — Exiting a Program; Signal Handling; VLAs; goto",
+                                    "Sedgewick, Algorithms — Ch. 5.1: String Sorts (key-indexed counting, LSD, MSD)",
                                 ],
                                 [
                                     "2.59",
                                     "math",
-                                    "Epp, Discrete Mathematics — 9.9: Conditional Probability, Bayes' Formula, and Independent Events",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 6.1: Graphs (Degree of a Vertex; Connectivity; Cycles; Trees)",
                                 ],
                                 [
                                     "2.60",
                                     "code",
-                                    "Beej's Guide to C Programming — Compound Literals; Arrays II; setjmp/longjmp; Incomplete Types",
+                                    "Sedgewick, Algorithms — Ch. 5.2: Tries (R-way tries, ternary search tries)",
                                 ],
                                 [
                                     "2.61",
                                     "math",
-                                    "Epp, Discrete Mathematics — 10.1–10.2: Trails, Paths, Circuits; Matrix Representations",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 6.2: Spanning Trees and Rooted Trees (Spanning Trees; BFS; Rooted Trees)",
                                 ],
                                 [
                                     "2.62",
                                     "code",
-                                    "Beej's Guide to C Programming — Complex Numbers; Fixed Width Integers; Date and Time",
+                                    "Sedgewick, Algorithms — Ch. 5.3: Substring Search (KMP, Boyer-Moore, Rabin-Karp)",
                                 ],
                                 [
                                     "2.63",
                                     "math",
-                                    "Epp, Discrete Mathematics — 10.3–10.4: Isomorphisms; Trees",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 6.3: Eulerian and Hamiltonian Graphs I (Eulerian Tours and Trails; Finding Eulerian Tours; Hamiltonian Paths and Cycles)",
                                 ],
                                 [
                                     "2.64",
                                     "code",
-                                    "Beej's Guide to C Programming — Multithreading; Atomics; Function and Alignment Specifiers",
+                                    "Sedgewick, Algorithms — Ch. 5.4: Regular Expressions (REs, NFAs, applications)",
                                 ],
                                 [
                                     "2.65",
                                     "math",
-                                    "Epp, Discrete Mathematics — 10.5–10.6: Rooted Trees; Spanning Trees and Shortest Path",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 6.3: Eulerian and Hamiltonian Graphs II (NP-Complete Problems; Proving That Problems Are NP-Complete)",
                                 ],
                                 [
                                     "2.66",
                                     "code",
-                                    "Beej's Guide to Network Programming — Intro; What Is a Socket; IP Addresses; IPv4/IPv6",
+                                    "Sedgewick, Algorithms — Ch. 5.5: Data Compression (Huffman, LZW)",
                                 ],
                                 [
                                     "2.67",
                                     "math",
-                                    "Epp, Discrete Mathematics — 11.1–11.2: Real-Valued Functions; Big-O, Big-Omega, Big-Theta",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 6.4: Matching Theory I (Idea of a Matching; Making Matchings Bigger)",
                                 ],
                                 [
                                     "2.68",
                                     "code",
-                                    "Beej's Guide to Network Programming — getaddrinfo; Client/Server Background; Socket Syscalls",
+                                    "Sedgewick, Algorithms — Ch. 6: Context I (event-driven simulation)",
                                 ],
                                 [
                                     "2.69",
                                     "math",
-                                    "Epp, Discrete Mathematics — 11.3–11.4: Algorithm Efficiency I; Exponential and Logarithmic Orders",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 6.4: Matching Theory II (Bipartite Matching; Augmenting Paths; Augmentation-Cover Algorithm)",
                                 ],
                                 [
                                     "2.70",
                                     "code",
-                                    "Beej's Guide to Network Programming — send/recv; Datagram Sockets; Advanced Techniques",
+                                    "Sedgewick, Algorithms — Ch. 6: Context II (B-tree, suffix arrays)",
                                 ],
                                 [
                                     "2.71",
                                     "math",
-                                    "Epp, Discrete Mathematics — 11.5: Algorithm Efficiency II",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 6.5: Coloring and Planarity I (Idea of Coloring; Interval Graphs)",
                                 ],
-                                ["2.72", "code", "LC Arrays &amp; Hashing 1"],
+                                [
+                                    "2.72",
+                                    "code",
+                                    "Sedgewick, Algorithms — Ch. 6: Context III (network-flow, reduction)",
+                                ],
                                 [
                                     "2.73",
                                     "math",
-                                    "Epp, Discrete Mathematics — 12.1: Formal Languages and Regular Expressions",
+                                    "Stein, Discrete Mathematics for Computer Scientists — 6.5: Coloring and Planarity II (Planarity; Faces of a Planar Drawing; Five-Color Theorem)",
                                 ],
-                                ["2.74", "code", "LC Linked Lists 1"],
+                                [
+                                    "2.74",
+                                    "code",
+                                    "Sedgewick, Algorithms — Ch. 6: Context IV (intractability)",
+                                ],
                                 [
                                     "2.75",
                                     "math",
-                                    "Epp, Discrete Mathematics — 12.2–12.3: Finite-State Automata; Simplifying Finite-State Automata",
+                                    "Stein, Discrete Mathematics for Computer Scientists — Appendix A: Derivation of the More General Master Theorem",
                                 ],
-                                ["2.76", "code", "LC Stacks &amp; Queues 1"],
-                                ["2.77", "code", "LC Trees 1"],
-                                ["2.78", "code", "LC Heaps &amp; Hashing 1"],
-                                ["2.79", "code", "LC Sorting 1"],
-                                ["2.80", "code", "LC Graphs 1"],
-                                [
-                                    "2.81",
-                                    "code",
-                                    "LC Union-Find &amp; Backtracking 1",
-                                ],
+                                ["2.76", "code", "LC Arrays &amp; Hashing 1"],
+                                ["2.77", "code", "LC Two Pointers 1"],
+                                ["2.78", "code", "LC Sliding Window 1"],
+                                ["2.79", "code", "LC Stack 1"],
+                                ["2.80", "code", "LC Binary Search 1"],
+                                ["2.81", "code", "LC Linked List 1"],
+                                ["2.82", "code", "LC Trees 1"],
+                                ["2.83", "code", "LC Heap 1"],
                             ],
                         },
                     ],
@@ -1194,8 +1129,8 @@
                 {
                     n: 3,
                     icon: "⚙️",
-                    title: "Engineering Maths & Computer Systems",
-                    gate: "CS:APP labs, plus the project work they require.",
+                    title: "Engineering Mathematics & Computer Systems",
+                    gate: "CS:APP labs complete — Data Lab, Bomb Lab, Attack Lab, Cache Lab, Shell Lab, Malloc Lab, Proxy Lab — plus the project work they require.",
                     sections: [
                         {
                             title: null,
@@ -1208,7 +1143,7 @@
                                 [
                                     "3.02",
                                     "code",
-                                    "CS:APP — Ch. 1: A Tour of Computer Systems",
+                                    '<a href="https://www.youtube.com/watch?v=xND0t1pr3KY" target="_blank" rel="noopener">C Programming Full Course for free ⚙️</a>',
                                 ],
                                 [
                                     "3.03",
@@ -1218,7 +1153,7 @@
                                 [
                                     "3.04",
                                     "code",
-                                    "CS:APP — Ch. 2: Representing and Manipulating Information I (2.1)",
+                                    "CS:APP — Ch. 1: A Tour of Computer Systems",
                                 ],
                                 [
                                     "3.05",
@@ -1228,7 +1163,7 @@
                                 [
                                     "3.06",
                                     "code",
-                                    "CS:APP — Ch. 2: Representing and Manipulating Information II (2.2–2.3)",
+                                    "CS:APP — Ch. 2: Representing and Manipulating Information I (2.1)",
                                 ],
                                 [
                                     "3.07",
@@ -1238,7 +1173,7 @@
                                 [
                                     "3.08",
                                     "code",
-                                    "CS:APP — Ch. 2: Representing and Manipulating Information III (2.4–2.5)",
+                                    "CS:APP — Ch. 2: Representing and Manipulating Information II (2.2–2.3)",
                                 ],
                                 [
                                     "3.09",
@@ -1248,7 +1183,7 @@
                                 [
                                     "3.10",
                                     "code",
-                                    "CS:APP — Ch. 3: Machine-Level Representation of Programs I (3.1–3.4)",
+                                    "CS:APP — Ch. 2: Representing and Manipulating Information III (2.4–2.5)",
                                 ],
                                 [
                                     "3.11",
@@ -1258,7 +1193,7 @@
                                 [
                                     "3.12",
                                     "code",
-                                    "CS:APP — Ch. 3: Machine-Level Representation of Programs II (3.5–3.6)",
+                                    "CS:APP — Ch. 3: Machine-Level Representation of Programs I (3.1–3.4)",
                                 ],
                                 [
                                     "3.13",
@@ -1268,7 +1203,7 @@
                                 [
                                     "3.14",
                                     "code",
-                                    "CS:APP — Ch. 3: Machine-Level Representation of Programs III (3.7–3.9)",
+                                    "CS:APP — Ch. 3: Machine-Level Representation of Programs II (3.5–3.6)",
                                 ],
                                 [
                                     "3.15",
@@ -1278,7 +1213,7 @@
                                 [
                                     "3.16",
                                     "code",
-                                    "CS:APP — Ch. 3: Machine-Level Representation of Programs IV (3.10–3.12)",
+                                    "CS:APP — Ch. 3: Machine-Level Representation of Programs III (3.7–3.9)",
                                 ],
                                 [
                                     "3.17",
@@ -1288,7 +1223,7 @@
                                 [
                                     "3.18",
                                     "code",
-                                    "CS:APP — Ch. 4: Processor Architecture I (4.1–4.2)",
+                                    "CS:APP — Ch. 3: Machine-Level Representation of Programs IV (3.10–3.12)",
                                 ],
                                 [
                                     "3.19",
@@ -1298,7 +1233,7 @@
                                 [
                                     "3.20",
                                     "code",
-                                    "CS:APP — Ch. 4: Processor Architecture II (4.3)",
+                                    "CS:APP — Ch. 4: Processor Architecture I (4.1–4.2)",
                                 ],
                                 [
                                     "3.21",
@@ -1308,7 +1243,7 @@
                                 [
                                     "3.22",
                                     "code",
-                                    "CS:APP — Ch. 4: Processor Architecture III (4.4–4.5)",
+                                    "CS:APP — Ch. 4: Processor Architecture II (4.3)",
                                 ],
                                 [
                                     "3.23",
@@ -1318,7 +1253,7 @@
                                 [
                                     "3.24",
                                     "code",
-                                    "CS:APP — Ch. 4: Processor Architecture IV (4.5.6–4.6)",
+                                    "CS:APP — Ch. 4: Processor Architecture III (4.4–4.5)",
                                 ],
                                 [
                                     "3.25",
@@ -1328,7 +1263,7 @@
                                 [
                                     "3.26",
                                     "code",
-                                    "CS:APP — Ch. 5: Optimizing Program Performance I (5.1–5.6)",
+                                    "CS:APP — Ch. 4: Processor Architecture IV (4.5.6–4.6)",
                                 ],
                                 [
                                     "3.27",
@@ -1338,7 +1273,7 @@
                                 [
                                     "3.28",
                                     "code",
-                                    "CS:APP — Ch. 5: Optimizing Program Performance II (5.7–5.15)",
+                                    "CS:APP — Ch. 5: Optimizing Program Performance I (5.1–5.6)",
                                 ],
                                 [
                                     "3.29",
@@ -1348,7 +1283,7 @@
                                 [
                                     "3.30",
                                     "code",
-                                    "CS:APP — Ch. 6: The Memory Hierarchy I (6.1–6.3)",
+                                    "CS:APP — Ch. 5: Optimizing Program Performance II (5.7–5.15)",
                                 ],
                                 [
                                     "3.31",
@@ -1358,24 +1293,24 @@
                                 [
                                     "3.32",
                                     "code",
-                                    "CS:APP — Ch. 6: The Memory Hierarchy II (6.4–6.7)",
+                                    "CS:APP — Ch. 6: The Memory Hierarchy I (6.1–6.3)",
                                 ],
                                 [
                                     "3.33",
                                     "math",
                                     "Croft, Engineering Mathematics — Ch. 14–15: Techniques of Integration; Applications of Integration",
                                 ],
-                                ["3.34", "code", "CS:APP — Ch. 7: Linking"],
+                                [
+                                    "3.34",
+                                    "code",
+                                    "CS:APP — Ch. 6: The Memory Hierarchy II (6.4–6.7)",
+                                ],
                                 [
                                     "3.35",
                                     "math",
                                     "Croft, Engineering Mathematics — Ch. 16–17: Further Topics in Integration; Numerical Integration",
                                 ],
-                                [
-                                    "3.36",
-                                    "code",
-                                    "CS:APP — Ch. 8: Exceptional Control Flow I (8.1–8.3)",
-                                ],
+                                ["3.36", "code", "CS:APP — Ch. 7: Linking"],
                                 [
                                     "3.37",
                                     "math",
@@ -1384,7 +1319,7 @@
                                 [
                                     "3.38",
                                     "code",
-                                    "CS:APP — Ch. 8: Exceptional Control Flow II (8.4–8.8)",
+                                    "CS:APP — Ch. 8: Exceptional Control Flow I (8.1–8.3)",
                                 ],
                                 [
                                     "3.39",
@@ -1394,7 +1329,7 @@
                                 [
                                     "3.40",
                                     "code",
-                                    "CS:APP — Ch. 9: Virtual Memory I (9.1–9.4)",
+                                    "CS:APP — Ch. 8: Exceptional Control Flow II (8.4–8.8)",
                                 ],
                                 [
                                     "3.41",
@@ -1404,7 +1339,7 @@
                                 [
                                     "3.42",
                                     "code",
-                                    "CS:APP — Ch. 9: Virtual Memory II (9.5–9.8)",
+                                    "CS:APP — Ch. 9: Virtual Memory I (9.1–9.4)",
                                 ],
                                 [
                                     "3.43",
@@ -1414,7 +1349,7 @@
                                 [
                                     "3.44",
                                     "code",
-                                    "CS:APP — Ch. 9: Virtual Memory III (9.9–9.12)",
+                                    "CS:APP — Ch. 9: Virtual Memory II (9.5–9.8)",
                                 ],
                                 [
                                     "3.45",
@@ -1424,7 +1359,7 @@
                                 [
                                     "3.46",
                                     "code",
-                                    "CS:APP — Ch. 10: System-Level I/O",
+                                    "CS:APP — Ch. 9: Virtual Memory III (9.9–9.12)",
                                 ],
                                 [
                                     "3.47",
@@ -1434,7 +1369,7 @@
                                 [
                                     "3.48",
                                     "code",
-                                    "CS:APP — Ch. 11: Network Programming I (11.1–11.3)",
+                                    "CS:APP — Ch. 10: System-Level I/O",
                                 ],
                                 [
                                     "3.49",
@@ -1444,7 +1379,7 @@
                                 [
                                     "3.50",
                                     "code",
-                                    "CS:APP — Ch. 11: Network Programming II (11.4–11.7)",
+                                    "CS:APP — Ch. 11: Network Programming I (11.1–11.3)",
                                 ],
                                 [
                                     "3.51",
@@ -1454,7 +1389,7 @@
                                 [
                                     "3.52",
                                     "code",
-                                    "CS:APP — Ch. 12: Concurrent Programming I (12.1–12.4)",
+                                    "CS:APP — Ch. 11: Network Programming II (11.4–11.7)",
                                 ],
                                 [
                                     "3.53",
@@ -1464,7 +1399,7 @@
                                 [
                                     "3.54",
                                     "code",
-                                    "CS:APP — Ch. 12: Concurrent Programming II (12.5–12.8)",
+                                    "CS:APP — Ch. 12: Concurrent Programming I (12.1–12.4)",
                                 ],
                                 [
                                     "3.55",
@@ -1473,54 +1408,59 @@
                                 ],
                                 [
                                     "3.56",
-                                    "math",
-                                    "Croft, Engineering Mathematics — Ch. 25: Functions of Several Variables",
+                                    "code",
+                                    "CS:APP — Ch. 12: Concurrent Programming II (12.5–12.8)",
                                 ],
                                 [
                                     "3.57",
                                     "math",
-                                    "Croft, Engineering Mathematics — Ch. 26: Vector Calculus",
+                                    "Croft, Engineering Mathematics — Ch. 25: Functions of Several Variables",
                                 ],
                                 [
                                     "3.58",
                                     "math",
-                                    "Croft, Engineering Mathematics — Ch. 27: Line Integrals and Multiple Integrals",
+                                    "Croft, Engineering Mathematics — Ch. 26: Vector Calculus",
                                 ],
                                 [
                                     "3.59",
                                     "math",
-                                    "Croft, Engineering Mathematics — Ch. 28: Probability",
+                                    "Croft, Engineering Mathematics — Ch. 27: Line Integrals and Multiple Integrals",
                                 ],
                                 [
                                     "3.60",
                                     "math",
-                                    "Croft, Engineering Mathematics — Ch. 29: Statistics and Probability Distributions I (29.1–29.9): Random Variables; Mean and Standard Deviation; Expected Value; Permutations and Combinations",
+                                    "Croft, Engineering Mathematics — Ch. 28: Probability",
                                 ],
                                 [
                                     "3.61",
                                     "math",
+                                    "Croft, Engineering Mathematics — Ch. 29: Statistics and Probability Distributions I (29.1–29.9): Random Variables; Mean and Standard Deviation; Expected Value; Permutations and Combinations",
+                                ],
+                                [
+                                    "3.62",
+                                    "math",
                                     "Croft, Engineering Mathematics — Ch. 29: Statistics and Probability Distributions II (29.10–29.15): Binomial, Poisson, Uniform, Exponential and Normal Distributions; Reliability Engineering",
                                 ],
-                                ["3.62", "code", "LC Arrays &amp; Strings 1"],
-                                ["3.63", "code", "LC Two Pointers 1"],
-                                ["3.64", "code", "LC Memory &amp; Pointers 1"],
-                                ["3.65", "code", "LC Bit Manipulation 1"],
-                                ["3.66", "code", "LC I/O &amp; Files 1"],
-                                ["3.67", "code", "LC Networking 1"],
-                                ["3.68", "code", "LC Concurrency 1"],
-                                ["3.69", "code", "LC Optimization 1"],
+                                ["3.63", "code", "LC Arrays &amp; Strings 1"],
+                                ["3.64", "code", "LC Two Pointers 1"],
+                                ["3.65", "code", "LC Sliding Window 1"],
+                                ["3.66", "code", "LC Binary Search 1"],
+                                ["3.67", "code", "LC Stack 1"],
+                                ["3.68", "code", "LC Linked List 1"],
+                                ["3.69", "code", "LC Bit Manipulation 1"],
+                                ["3.70", "code", "LC Memory &amp; Pointers 1"],
                             ],
                         },
                     ],
                 },
                 {
                     n: 4,
-                    icon: "🧮",
-                    title: "Differential Equations, Linear Algebra & Graph/String Algorithms",
-                    gate: "Sedgewick Chapters 4–6 implemented and tested.",
+                    icon: "🔬",
+                    title: "Advanced Engineering Mathematics, Compilers & Capstone",
+                    gate: "Kreyszig complete, Sandler complete (working C compiler passing the final test suite), both system design courses done, and the capstone documented and published.",
                     sections: [
                         {
-                            title: null,
+                            title: "Phase 1 — Kreyszig pairs with Sandler",
                             sessions: [
                                 [
                                     "4.01",
@@ -1530,7 +1470,7 @@
                                 [
                                     "4.02",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 4.1: Undirected Graphs (API, depth-first search)",
+                                    '<a href="https://www.youtube.com/watch?v=GQp1zzTwrIg" target="_blank" rel="noopener">C++ FULL COURSE For Beginners (Learn C++ in 10 hours)</a>',
                                 ],
                                 [
                                     "4.03",
@@ -1540,7 +1480,7 @@
                                 [
                                     "4.04",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 4.1: Undirected Graphs (breadth-first search, connected components)",
+                                    "Sandler, Writing a C Compiler — Ch. 1: A Minimal Compiler I",
                                 ],
                                 [
                                     "4.05",
@@ -1550,7 +1490,7 @@
                                 [
                                     "4.06",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 4.2: Directed Graphs (reachability, cycles, topological sort)",
+                                    "Sandler, Writing a C Compiler — Ch. 1: A Minimal Compiler II",
                                 ],
                                 [
                                     "4.07",
@@ -1560,7 +1500,7 @@
                                 [
                                     "4.08",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 4.2: Directed Graphs (strong components, applications)",
+                                    "Sandler, Writing a C Compiler — Ch. 2: Unary Operators",
                                 ],
                                 [
                                     "4.09",
@@ -1570,7 +1510,7 @@
                                 [
                                     "4.10",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 4.3: Minimum Spanning Trees (Prim, Kruskal)",
+                                    "Sandler, Writing a C Compiler — Ch. 3: Binary Operators I",
                                 ],
                                 [
                                     "4.11",
@@ -1580,7 +1520,7 @@
                                 [
                                     "4.12",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 4.3: Minimum Spanning Trees (applications, analysis)",
+                                    "Sandler, Writing a C Compiler — Ch. 3: Binary Operators II",
                                 ],
                                 [
                                     "4.13",
@@ -1590,7 +1530,7 @@
                                 [
                                     "4.14",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 4.4: Shortest Paths (Dijkstra, edge-weighted DAGs)",
+                                    "Sandler, Writing a C Compiler — Ch. 4: Logical and Relational Operators I",
                                 ],
                                 [
                                     "4.15",
@@ -1600,7 +1540,7 @@
                                 [
                                     "4.16",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 4.4: Shortest Paths (Bellman-Ford, applications)",
+                                    "Sandler, Writing a C Compiler — Ch. 4: Logical and Relational Operators II",
                                 ],
                                 [
                                     "4.17",
@@ -1610,7 +1550,7 @@
                                 [
                                     "4.18",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 5.1: String Sorts (key-indexed counting, LSD, MSD)",
+                                    "Sandler, Writing a C Compiler — Ch. 5: Local Variables I",
                                 ],
                                 [
                                     "4.19",
@@ -1620,7 +1560,7 @@
                                 [
                                     "4.20",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 5.2: Tries (R-way tries, ternary search tries)",
+                                    "Sandler, Writing a C Compiler — Ch. 5: Local Variables II",
                                 ],
                                 [
                                     "4.21",
@@ -1630,7 +1570,7 @@
                                 [
                                     "4.22",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 5.3: Substring Search (KMP, Boyer-Moore, Rabin-Karp)",
+                                    "Sandler, Writing a C Compiler — Ch. 6: if Statements and Conditional Expressions",
                                 ],
                                 [
                                     "4.23",
@@ -1640,7 +1580,7 @@
                                 [
                                     "4.24",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 5.4: Regular Expressions (REs, NFAs, applications)",
+                                    "Sandler, Writing a C Compiler — Ch. 7: Compound Statements",
                                 ],
                                 [
                                     "4.25",
@@ -1650,7 +1590,7 @@
                                 [
                                     "4.26",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 5.5: Data Compression (Huffman, LZW)",
+                                    "Sandler, Writing a C Compiler — Ch. 8: Loops I",
                                 ],
                                 [
                                     "4.27",
@@ -1660,20 +1600,28 @@
                                 [
                                     "4.28",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 6: Context (applications and case studies)",
+                                    "Sandler, Writing a C Compiler — Ch. 8: Loops II",
                                 ],
                                 [
                                     "4.29",
                                     "math",
                                     "Kreyszig, Advanced Engineering Mathematics — Ch. 9: Vector Differential Calculus II (9.6–9.9): Functions of Several Variables; Gradient; Divergence; Curl",
                                 ],
-                                ["4.30", "code", "LC Arrays &amp; Hashing 1"],
+                                [
+                                    "4.30",
+                                    "code",
+                                    "Sandler, Writing a C Compiler — Ch. 9: Functions I",
+                                ],
                                 [
                                     "4.31",
                                     "math",
                                     "Kreyszig, Advanced Engineering Mathematics — Ch. 10: Vector Integral Calculus I (10.1–10.5): Line Integrals; Path Independence; Double Integrals; Green's Theorem; Surfaces",
                                 ],
-                                ["4.32", "code", "LC Math &amp; Probability 1"],
+                                [
+                                    "4.32",
+                                    "code",
+                                    "Sandler, Writing a C Compiler — Ch. 9: Functions II",
+                                ],
                                 [
                                     "4.33",
                                     "math",
@@ -1682,414 +1630,261 @@
                                 [
                                     "4.34",
                                     "code",
-                                    "LC Matrix &amp; Linear Algebra 1",
-                                ],
-                                ["4.35", "code", "LC Dynamic Programming 1"],
-                                [
-                                    "4.36",
-                                    "code",
-                                    "LC Linked Lists &amp; Concurrency 1",
-                                ],
-                                ["4.37", "code", "LC Stacks &amp; Queues 1"],
-                                [
-                                    "4.38",
-                                    "code",
-                                    "LC Graphs &amp; Topological Sort 1",
+                                    "Sandler, Writing a C Compiler — Ch. 10: File Scope Variables and Storage-Class Specifiers I",
                                 ],
                                 [
-                                    "4.39",
-                                    "code",
-                                    "LC Randomized &amp; Simulation 1",
-                                ],
-                            ],
-                        },
-                    ],
-                },
-                {
-                    n: 5,
-                    icon: "🔬",
-                    title: "Fourier, Complex Analysis & Compilers",
-                    gate: "A C compiler passing the Sandler test suite through the final chapter.",
-                    sections: [
-                        {
-                            title: null,
-                            sessions: [
-                                [
-                                    "5.01",
+                                    "4.35",
                                     "math",
                                     "Kreyszig, Advanced Engineering Mathematics — Ch. 11: Fourier Analysis I (11.1–11.6): Fourier Series; Half-Range Expansions; Forced Oscillations; Sturm–Liouville Problems; Orthogonal Series",
                                 ],
                                 [
-                                    "5.02",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 1: A Minimal Compiler I",
-                                ],
-                                [
-                                    "5.03",
-                                    "math",
-                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 11: Fourier Analysis II (11.7–11.10): Fourier Integral; Cosine and Sine Transforms; Fourier Transform, DFT and FFT; Tables of Transforms",
-                                ],
-                                [
-                                    "5.04",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 1: A Minimal Compiler II",
-                                ],
-                                [
-                                    "5.05",
-                                    "math",
-                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 12: Partial Differential Equations I (12.1–12.5): Basic Concepts; Vibrating String; Separating Variables; D'Alembert's Solution; Heat Equation Modeling",
-                                ],
-                                [
-                                    "5.06",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 2: Unary Operators",
-                                ],
-                                [
-                                    "5.07",
-                                    "math",
-                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 12: Partial Differential Equations II (12.6–12.12): Heat Equation Solutions; Membranes; Laplacian in Polar Coordinates; Laplace's Equation; Laplace Transforms",
-                                ],
-                                [
-                                    "5.08",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 3: Binary Operators I",
-                                ],
-                                [
-                                    "5.09",
-                                    "math",
-                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 13: Complex Numbers and Functions. Complex Differentiation",
-                                ],
-                                [
-                                    "5.10",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 3: Binary Operators II",
-                                ],
-                                [
-                                    "5.11",
-                                    "math",
-                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 14: Complex Integration",
-                                ],
-                                [
-                                    "5.12",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 4: Logical and Relational Operators I",
-                                ],
-                                [
-                                    "5.13",
-                                    "math",
-                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 15: Power Series, Taylor Series",
-                                ],
-                                [
-                                    "5.14",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 4: Logical and Relational Operators II",
-                                ],
-                                [
-                                    "5.15",
-                                    "math",
-                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 16: Laurent Series. Residue Integration",
-                                ],
-                                [
-                                    "5.16",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 5: Local Variables I",
-                                ],
-                                [
-                                    "5.17",
-                                    "math",
-                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 17: Conformal Mapping",
-                                ],
-                                [
-                                    "5.18",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 5: Local Variables II",
-                                ],
-                                [
-                                    "5.19",
-                                    "math",
-                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 18: Complex Analysis and Potential Theory",
-                                ],
-                                [
-                                    "5.20",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 6: if Statements and Conditional Expressions",
-                                ],
-                                [
-                                    "5.21",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 7: Compound Statements",
-                                ],
-                                [
-                                    "5.22",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 8: Loops I",
-                                ],
-                                [
-                                    "5.23",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 8: Loops II",
-                                ],
-                                [
-                                    "5.24",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 9: Functions I",
-                                ],
-                                [
-                                    "5.25",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 9: Functions II",
-                                ],
-                                [
-                                    "5.26",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 10: File Scope Variables and Storage-Class Specifiers I",
-                                ],
-                                [
-                                    "5.27",
+                                    "4.36",
                                     "code",
                                     "Sandler, Writing a C Compiler — Ch. 10: File Scope Variables and Storage-Class Specifiers II",
                                 ],
                                 [
-                                    "5.28",
+                                    "4.37",
+                                    "math",
+                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 11: Fourier Analysis II (11.7–11.10): Fourier Integral; Cosine and Sine Transforms; Fourier Transform, DFT and FFT; Tables of Transforms",
+                                ],
+                                [
+                                    "4.38",
                                     "code",
                                     "Sandler, Writing a C Compiler — Ch. 11: Long Integers",
                                 ],
                                 [
-                                    "5.29",
+                                    "4.39",
+                                    "math",
+                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 12: Partial Differential Equations I (12.1–12.5): Basic Concepts; Vibrating String; Separating Variables; D'Alembert's Solution; Heat Equation Modeling",
+                                ],
+                                [
+                                    "4.40",
                                     "code",
                                     "Sandler, Writing a C Compiler — Ch. 12: Unsigned Integers",
                                 ],
                                 [
-                                    "5.30",
+                                    "4.41",
+                                    "math",
+                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 12: Partial Differential Equations II (12.6–12.12): Heat Equation Solutions; Membranes; Laplacian in Polar Coordinates; Laplace's Equation; Laplace Transforms",
+                                ],
+                                [
+                                    "4.42",
                                     "code",
                                     "Sandler, Writing a C Compiler — Ch. 13: Floating-Point Numbers I",
                                 ],
                                 [
-                                    "5.31",
+                                    "4.43",
+                                    "math",
+                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 13: Complex Numbers and Functions. Complex Differentiation",
+                                ],
+                                [
+                                    "4.44",
                                     "code",
                                     "Sandler, Writing a C Compiler — Ch. 13: Floating-Point Numbers II",
                                 ],
                                 [
-                                    "5.32",
+                                    "4.45",
+                                    "math",
+                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 14: Complex Integration",
+                                ],
+                                [
+                                    "4.46",
                                     "code",
                                     "Sandler, Writing a C Compiler — Ch. 14: Pointers I",
                                 ],
                                 [
-                                    "5.33",
+                                    "4.47",
+                                    "math",
+                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 15: Power Series, Taylor Series",
+                                ],
+                                [
+                                    "4.48",
                                     "code",
                                     "Sandler, Writing a C Compiler — Ch. 14: Pointers II",
                                 ],
                                 [
-                                    "5.34",
+                                    "4.49",
+                                    "math",
+                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 16: Laurent Series. Residue Integration",
+                                ],
+                                [
+                                    "4.50",
                                     "code",
                                     "Sandler, Writing a C Compiler — Ch. 15: Arrays and Pointer Arithmetic I",
                                 ],
                                 [
-                                    "5.35",
+                                    "4.51",
+                                    "math",
+                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 17: Conformal Mapping",
+                                ],
+                                [
+                                    "4.52",
                                     "code",
                                     "Sandler, Writing a C Compiler — Ch. 15: Arrays and Pointer Arithmetic II",
                                 ],
                                 [
-                                    "5.36",
+                                    "4.53",
+                                    "math",
+                                    "Kreyszig, Advanced Engineering Mathematics — Ch. 18: Complex Analysis and Potential Theory",
+                                ],
+                                [
+                                    "4.54",
                                     "code",
                                     "Sandler, Writing a C Compiler — Ch. 16: Characters and Strings I",
                                 ],
                                 [
-                                    "5.37",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 16: Characters and Strings II",
-                                ],
-                                [
-                                    "5.38",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 17: Dynamic Memory Allocation I",
-                                ],
-                                [
-                                    "5.39",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 17: Dynamic Memory Allocation II",
-                                ],
-                                [
-                                    "5.40",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 18: Structures I",
-                                ],
-                                [
-                                    "5.41",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 18: Structures II",
-                                ],
-                                [
-                                    "5.42",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 19: Optimizing TACKY Programs",
-                                ],
-                                [
-                                    "5.43",
-                                    "code",
-                                    "Sandler, Writing a C Compiler — Ch. 20: Register Allocation",
-                                ],
-                            ],
-                        },
-                    ],
-                },
-                {
-                    n: 6,
-                    icon: "🌌",
-                    title: "Numerics, Statistics, Computation & Capstone",
-                    gate: "Kreyszig complete, Sedgewick complete, and a capstone project combining algorithms, systems, and compilers.",
-                    sections: [
-                        {
-                            title: "Phase 1 — Kreyszig pairs with Sedgewick",
-                            sessions: [
-                                [
-                                    "6.01",
+                                    "4.55",
                                     "math",
                                     "Kreyszig, Advanced Engineering Mathematics — Ch. 19: Numerics in General I (19.1–19.3): Introduction; Solution of Equations by Iteration; Interpolation",
                                 ],
                                 [
-                                    "6.02",
+                                    "4.56",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 6: Context (event-driven simulation)",
+                                    "Sandler, Writing a C Compiler — Ch. 16: Characters and Strings II",
                                 ],
                                 [
-                                    "6.03",
+                                    "4.57",
                                     "math",
                                     "Kreyszig, Advanced Engineering Mathematics — Ch. 19: Numerics in General II (19.4–19.5): Spline Interpolation; Numeric Integration and Differentiation",
                                 ],
                                 [
-                                    "6.04",
+                                    "4.58",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 6: Context (B-tree, suffix arrays)",
+                                    "Sandler, Writing a C Compiler — Ch. 17: Dynamic Memory Allocation I",
                                 ],
                                 [
-                                    "6.05",
+                                    "4.59",
                                     "math",
                                     "Kreyszig, Advanced Engineering Mathematics — Ch. 20: Numeric Linear Algebra I (20.1–20.4): Gauss Elimination; LU-Factorization; Iteration; Ill-Conditioning and Norms",
                                 ],
                                 [
-                                    "6.06",
+                                    "4.60",
                                     "code",
-                                    "Sedgewick, Algorithms — Ch. 6: Context (network-flow, reduction)",
+                                    "Sandler, Writing a C Compiler — Ch. 17: Dynamic Memory Allocation II",
                                 ],
                                 [
-                                    "6.07",
+                                    "4.61",
                                     "math",
                                     "Kreyszig, Advanced Engineering Mathematics — Ch. 20: Numeric Linear Algebra II (20.5–20.9): Least Squares; Eigenvalue Problems; Power Method; QR-Factorization",
                                 ],
                                 [
-                                    "6.08",
+                                    "4.62",
                                     "code",
-                                    "Capstone — Implement a graph library with Sedgewick Ch4 algorithms",
+                                    "Sandler, Writing a C Compiler — Ch. 18: Structures I",
                                 ],
                                 [
-                                    "6.09",
+                                    "4.63",
                                     "math",
                                     "Kreyszig, Advanced Engineering Mathematics — Ch. 21: Numerics for ODEs and PDEs I (21.1–21.3): First-Order ODEs; Multistep Methods; Systems and Higher Order ODEs",
                                 ],
                                 [
-                                    "6.10",
+                                    "4.64",
                                     "code",
-                                    "Capstone — Implement a string processing toolkit with Sedgewick Ch5",
+                                    "Sandler, Writing a C Compiler — Ch. 18: Structures II",
                                 ],
                                 [
-                                    "6.11",
+                                    "4.65",
                                     "math",
                                     "Kreyszig, Advanced Engineering Mathematics — Ch. 21: Numerics for ODEs and PDEs II (21.4–21.7): Elliptic, Parabolic and Hyperbolic PDEs",
                                 ],
                                 [
-                                    "6.12",
+                                    "4.66",
                                     "code",
-                                    "Capstone — Build a compiler front end using Sandler's techniques",
+                                    "Sandler, Writing a C Compiler — Ch. 19: Optimizing TACKY Programs",
                                 ],
                                 [
-                                    "6.13",
+                                    "4.67",
                                     "math",
                                     "Kreyszig, Advanced Engineering Mathematics — Ch. 22: Unconstrained Optimization. Linear Programming",
                                 ],
                                 [
-                                    "6.14",
+                                    "4.68",
                                     "code",
-                                    "Capstone — Add optimization passes to the C compiler",
+                                    "Sandler, Writing a C Compiler — Ch. 20: Register Allocation",
                                 ],
                                 [
-                                    "6.15",
+                                    "4.69",
                                     "math",
                                     "Kreyszig, Advanced Engineering Mathematics — Ch. 23: Graphs. Combinatorial Optimization",
                                 ],
                                 [
-                                    "6.16",
-                                    "code",
-                                    "Capstone — Write a network server using Beej's guide",
-                                ],
-                                [
-                                    "6.17",
+                                    "4.70",
                                     "math",
                                     "Kreyszig, Advanced Engineering Mathematics — Ch. 24: Data Analysis. Probability Theory I (24.1–24.5): Data Representation; Probability; Permutations and Combinations; Random Variables",
                                 ],
                                 [
-                                    "6.18",
-                                    "code",
-                                    "Capstone — Integrate CS:APP concepts into a systems project",
-                                ],
-                                [
-                                    "6.19",
+                                    "4.71",
                                     "math",
                                     "Kreyszig, Advanced Engineering Mathematics — Ch. 24: Data Analysis. Probability Theory II (24.6–24.9): Mean and Variance; Binomial, Poisson, Hypergeometric; Normal Distribution; Several Random Variables",
                                 ],
                                 [
-                                    "6.20",
-                                    "code",
-                                    "Capstone — Build a Go API with Let's Go Further",
-                                ],
-                                [
-                                    "6.21",
+                                    "4.72",
                                     "math",
                                     "Kreyszig, Advanced Engineering Mathematics — Ch. 25: Mathematical Statistics I (25.1–25.5): Random Sampling; Estimation; Confidence Intervals; Hypothesis Tests; Quality Control",
                                 ],
                                 [
-                                    "6.22",
-                                    "code",
-                                    "Capstone — Build a UI with Next.js/TanStack (UI videos)",
-                                ],
-                                [
-                                    "6.23",
+                                    "4.73",
                                     "math",
                                     "Kreyszig, Advanced Engineering Mathematics — Ch. 25: Mathematical Statistics II (25.6–25.9): Acceptance Sampling; Goodness of Fit; Nonparametric Tests; Regression and Correlation",
                                 ],
                             ],
                         },
                         {
-                            title: "Phase 2 — Capstone, LeetCode & consolidation",
+                            title: "Phase 2 — System design",
                             sessions: [
                                 [
-                                    "6.24",
+                                    "4.74",
                                     "code",
-                                    "Capstone — Write a C data-structures library with Sedgewick",
+                                    '<a href="https://www.youtube.com/watch?v=soTfFFIQQ8U" target="_blank" rel="noopener">Design Software Systems Like a Senior Engineer – Complete Course</a>',
                                 ],
                                 [
-                                    "6.25",
+                                    "4.75",
                                     "code",
-                                    "Capstone — Benchmark and optimize algorithms",
+                                    '<a href="https://www.youtube.com/watch?v=C842vFY5kRo" target="_blank" rel="noopener">System Design Course – APIs, Databases, Caching, CDNs, Load Balancing & Production Infra</a>',
+                                ],
+                            ],
+                        },
+                        {
+                            title: "Phase 3 — Capstone",
+                            sessions: [
+                                [
+                                    "4.76",
+                                    "code",
+                                    "Capstone — Implement a graph library with Sedgewick Ch. 4 algorithms",
                                 ],
                                 [
-                                    "6.26",
+                                    "4.77",
+                                    "code",
+                                    "Capstone — Build a compiler front end using Sandler's techniques",
+                                ],
+                                [
+                                    "4.78",
+                                    "code",
+                                    "Capstone — Add optimization passes to the C compiler",
+                                ],
+                                [
+                                    "4.79",
                                     "code",
                                     "Capstone — Document and publish the capstone project",
                                 ],
-                                ["6.27", "code", "LC Graphs &amp; Search 1"],
-                                ["6.28", "code", "LC Dynamic Programming 1"],
-                                ["6.29", "code", "LC Greedy &amp; Intervals 1"],
-                                ["6.30", "code", "LC Backtracking 1"],
-                                ["6.31", "code", "LC Math &amp; Geometry 1"],
-                                ["6.32", "code", "LC Bit Manipulation 1"],
+                            ],
+                        },
+                        {
+                            title: "LeetCode",
+                            sessions: [
+                                ["4.80", "code", "LC Graphs &amp; Search 1"],
+                                ["4.81", "code", "LC Dynamic Programming 1"],
+                                ["4.82", "code", "LC Greedy &amp; Intervals 1"],
+                                ["4.83", "code", "LC Backtracking 1"],
+                                ["4.84", "code", "LC Math &amp; Geometry 1"],
+                                ["4.85", "code", "LC Bit Manipulation 1"],
                                 [
-                                    "6.33",
+                                    "4.86",
                                     "code",
                                     "LC Simulation &amp; Monte Carlo 1",
                                 ],
                                 [
-                                    "6.34",
+                                    "4.87",
                                     "code",
                                     "LC Complexity &amp; NP-Style 1",
                                 ],
@@ -2099,7 +1894,7 @@
                 },
             ];
 
-            const STORAGE_KEY = "curriculum-6block-v2";
+            const STORAGE_KEY = "curriculum-6block-v5";
             const esc = (s) =>
                 String(s)
                     .replace(/&/g, "&amp;")
