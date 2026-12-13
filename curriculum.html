@@ -374,6 +374,56 @@
                 outline: 3px solid var(--teal);
                 outline-offset: 3px;
             }
+            .filters {
+                display: flex;
+                gap: 0.5rem;
+                flex-wrap: wrap;
+                margin-top: 0.8rem;
+            }
+            .filter {
+                appearance: none;
+                border: 1px solid var(--line);
+                background: var(--surface);
+                color: var(--ink);
+                font: 600 0.82rem var(--font-body);
+                padding: 0.5rem 0.85rem;
+                border-radius: 999px;
+                cursor: pointer;
+            }
+            .filter[aria-pressed="true"] {
+                background: var(--teal);
+                border-color: var(--teal);
+                color: var(--bg);
+            }
+            .filter:focus-visible {
+                outline: 3px solid var(--teal);
+                outline-offset: 2px;
+            }
+            .filter span {
+                font-family: var(--font-mono);
+                font-size: 0.72rem;
+                opacity: 0.85;
+                margin-left: 0.25rem;
+            }
+            .daytag {
+                display: block;
+                font-family: var(--font-mono);
+                font-size: 0.68rem;
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+                margin-bottom: 0.1rem;
+            }
+            .daytag.math {
+                color: var(--violet);
+            }
+            .daytag.code {
+                color: var(--amber);
+            }
+            .row[hidden],
+            .session-list[hidden],
+            .phase-title[hidden] {
+                display: none;
+            }
             @media (max-width: 30rem) {
                 .shell {
                     padding-left: max(0.7rem, env(safe-area-inset-left));
@@ -424,8 +474,10 @@
                 <p class="eyebrow">The Schedule</p>
                 <h1 id="count-line" class="count-line">…</h1>
                 <p class="lede">
-                    Two strands in lockstep: math 📐 and code 💻. Video titles
-                    are links to YouTube.
+                    Maths 📐 Mon · Wed · Fri. Programming 💻 Tue · Thu · Sat.
+                    Sunday.
+                    <span id="schedule-note"></span> Video titles are links to
+                    YouTube.
                 </p>
                 <div
                     class="progress-track"
@@ -441,6 +493,32 @@
                 <div class="progress-meta">
                     <span id="done-meta">0 / 0 complete</span
                     ><span id="percent-meta">0%</span>
+                </div>
+                <div class="filters" role="group" aria-label="Filter days">
+                    <button
+                        type="button"
+                        class="filter"
+                        data-filter="all"
+                        aria-pressed="true"
+                    >
+                        All days
+                    </button>
+                    <button
+                        type="button"
+                        class="filter"
+                        data-filter="math"
+                        aria-pressed="false"
+                    >
+                        📐 Maths days <span id="f-math"></span>
+                    </button>
+                    <button
+                        type="button"
+                        class="filter"
+                        data-filter="code"
+                        aria-pressed="false"
+                    >
+                        💻 Programming days <span id="f-code"></span>
+                    </button>
                 </div>
             </div>
         </header>
@@ -1911,7 +1989,6 @@
                     ],
                 },
             ];
-
             const STORAGE_KEY = "curriculum-6block-v6";
             const esc = (s) =>
                 String(s)
@@ -1950,13 +2027,52 @@
 
             let state = safeRead();
             let lastDone = null;
+            let filter = "all";
 
             const allIds = new Set();
+            const strandOf = {};
             DATA.forEach((b) =>
                 b.sections.forEach((sec) =>
-                    sec.sessions.forEach(([id]) => allIds.add(id)),
+                    sec.sessions.forEach(([id, strand]) => {
+                        allIds.add(id);
+                        strandOf[id] = strand;
+                    }),
                 ),
             );
+
+            /* ---- Weekly schedule ---- */
+            const START = "2026-12-14"; // must be a Monday
+            const MATHS_DAYS = [1, 3, 5]; // Mon Wed Fri
+            const CODE_DAYS = [2, 4, 6]; // Tue Thu Sat (Sunday off)
+            const fmtDay = new Intl.DateTimeFormat("en-IE", {
+                weekday: "short",
+                day: "numeric",
+                month: "short",
+            });
+            const fmtFull = new Intl.DateTimeFormat("en-IE", {
+                weekday: "short",
+                day: "numeric",
+                month: "short",
+                year: "numeric",
+            });
+            const dateOf = {};
+            (function schedule() {
+                const d = new Date(START + "T12:00:00");
+                let first = true;
+                DATA.forEach((b) =>
+                    b.sections.forEach((sec) =>
+                        sec.sessions.forEach(([id, strand]) => {
+                            const ok =
+                                strand === "math" ? MATHS_DAYS : CODE_DAYS;
+                            if (!first) d.setDate(d.getDate() + 1);
+                            first = false;
+                            while (!ok.includes(d.getDay()))
+                                d.setDate(d.getDate() + 1);
+                            dateOf[id] = new Date(d);
+                        }),
+                    ),
+                );
+            })();
 
             const getDoneCount = () =>
                 Array.from(allIds).filter((id) => state[id]).length;
@@ -1964,14 +2080,19 @@
             function getNextId() {
                 for (const b of DATA)
                     for (const sec of b.sections)
-                        for (const [id] of sec.sessions)
-                            if (!state[id]) return id;
+                        for (const [id, strand] of sec.sessions)
+                            if (
+                                !state[id] &&
+                                (filter === "all" || strand === filter)
+                            )
+                                return id;
                 return null;
             }
 
             function render() {
                 const main = document.getElementById("main");
                 let html = "";
+                let day = 0;
                 DATA.forEach((block) => {
                     html += `<section class="block" aria-labelledby="block-${block.n}">`;
                     html += `<div class="block-header"><span class="block-kicker">BLOCK ${block.n}</span>`;
@@ -1981,12 +2102,13 @@
                             html += `<h3 class="phase-title">${esc(sec.title)}</h3>`;
                         html += `<div class="session-list">`;
                         sec.sessions.forEach(([id, strand, text]) => {
-                            html += `<label class="row" data-id="${id}">`;
+                            day++;
+                            html += `<label class="row" data-id="${id}" data-strand="${strand}">`;
                             html += `<input class="tick" type="checkbox" data-id="${id}" aria-label="Mark ${id} complete">`;
                             html += `<span class="box" aria-hidden="true"></span>`;
                             html += `<span class="sid">${id}</span>`;
                             html += `<span class="strand ${strand}" aria-hidden="true">${strand === "code" ? "💻" : "📐"}</span>`;
-                            html += `<span class="session-text">${text}</span></label>`;
+                            html += `<span class="session-text"><span class="daytag ${strand}">Day ${day} · ${fmtDay.format(dateOf[id])} · ${strand === "code" ? "Programming" : "Maths"}</span>${text}</span></label>`;
                         });
                         html += `</div>`;
                     });
@@ -1996,6 +2118,9 @@
                 main.querySelectorAll(".row a").forEach((a) =>
                     a.addEventListener("click", (e) => e.stopPropagation()),
                 );
+                const ids = [...allIds];
+                document.getElementById("schedule-note").textContent =
+                    `${fmtFull.format(dateOf[ids[0]])} → ${fmtFull.format(dateOf[ids[ids.length - 1]])}.`;
                 updateUI(false);
             }
 
@@ -2024,8 +2149,32 @@
                     const isDone = Boolean(state[id]);
                     row.classList.toggle("done", isDone);
                     row.classList.toggle("next", id === nextId);
+                    row.hidden =
+                        filter !== "all" && row.dataset.strand !== filter;
                     row.querySelector("input.tick").checked = isDone;
                 });
+
+                document.querySelectorAll(".session-list").forEach((list) => {
+                    const any = list.querySelector(".row:not([hidden])");
+                    list.hidden = !any;
+                    const prev = list.previousElementSibling;
+                    if (prev && prev.classList.contains("phase-title"))
+                        prev.hidden = !any;
+                });
+
+                ["math", "code"].forEach((s) => {
+                    const ids = [...allIds].filter((id) => strandOf[id] === s);
+                    document.getElementById("f-" + s).textContent =
+                        `${ids.filter((id) => state[id]).length}/${ids.length}`;
+                });
+                document
+                    .querySelectorAll(".filter")
+                    .forEach((b) =>
+                        b.setAttribute(
+                            "aria-pressed",
+                            String(b.dataset.filter === filter),
+                        ),
+                    );
 
                 if (pop && lastDone !== null && done !== lastDone) {
                     countLine.classList.remove("pop");
@@ -2058,6 +2207,15 @@
                     state = {};
                     safeWrite(state);
                     updateUI(true);
+                });
+
+            document
+                .querySelector(".filters")
+                .addEventListener("click", (e) => {
+                    const b = e.target.closest(".filter");
+                    if (!b) return;
+                    filter = b.dataset.filter;
+                    updateUI(false);
                 });
 
             render();
