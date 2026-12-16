@@ -9,6 +9,7 @@ const LG = pre("Let's Go — ");
 const LGF = pre("Let's Go Further — ");
 const CR = pre("Croft, Engineering Mathematics — ");
 const R = pre("Riley, Hobson &amp; Bence, Mathematical Methods — ");
+const YF = pre("Young &amp; Freedman, University Physics — ");
 const S = pre("Stein, Discrete Mathematics for Computer Scientists — ");
 const SW = pre("Sedgewick, Algorithms — ");
 const CA = pre("CS:APP — ");
@@ -40,6 +41,122 @@ const SANDLER = [
   return parts === 1 ? [p] : [p + " I", p + " II"];
 });
 
+/* Young & Freedman, University Physics — split across blocks */
+const YF_MECHANICS = [
+  YF(
+    "Ch. 1–2: Units, Physical Quantities, and Vectors; Motion Along a Straight Line",
+  ),
+  YF(
+    "Ch. 3: Motion in Two or Three Dimensions (Projectile Motion; Motion in a Circle; Relative Velocity)",
+  ),
+  YF(
+    "Ch. 4: Newton's Laws of Motion (Force and Interactions; Mass and Weight; Free-Body Diagrams)",
+  ),
+  YF(
+    "Ch. 5: Applying Newton's Laws (Equilibrium; Dynamics of Particles; Friction; Circular Motion)",
+  ),
+  YF(
+    "Ch. 6: Work and Kinetic Energy (Work–Energy Theorem; Varying Forces; Power)",
+  ),
+  YF(
+    "Ch. 7: Potential Energy and Energy Conservation (Gravitational and Elastic; Conservative Forces; Energy Diagrams)",
+  ),
+  YF(
+    "Ch. 8: Momentum, Impulse, and Collisions (Conservation of Momentum; Elastic Collisions; Center of Mass; Rocket Propulsion)",
+  ),
+  YF(
+    "Ch. 9: Rotation of Rigid Bodies (Angular Velocity and Acceleration; Rotational Energy; Moment of Inertia)",
+  ),
+  YF(
+    "Ch. 10: Dynamics of Rotational Motion (Torque; Angular Momentum; Gyroscopes and Precession)",
+  ),
+  YF(
+    "Ch. 11: Equilibrium and Elasticity (Center of Gravity; Stress, Strain, and Elastic Moduli)",
+  ),
+  YF(
+    "Ch. 12: Fluid Mechanics (Pressure; Buoyancy; Bernoulli's Equation; Viscosity and Turbulence)",
+  ),
+  YF(
+    "Ch. 13: Gravitation (Newton's Law of Gravitation; Satellites; Kepler's Laws; Black Holes)",
+  ),
+  YF(
+    "Ch. 14: Periodic Motion (Simple Harmonic Motion; Pendulums; Damped and Forced Oscillations; Resonance)",
+  ),
+];
+const YF_WAVES_THERMO_EM = [
+  YF(
+    "Ch. 15: Mechanical Waves (Mathematical Description of a Wave; Superposition; Standing Waves; Normal Modes)",
+  ),
+  YF(
+    "Ch. 16: Sound and Hearing (Intensity; Interference; Beats; Doppler Effect; Shock Waves)",
+  ),
+  YF(
+    "Ch. 17: Temperature and Heat (Thermal Expansion; Calorimetry; Heat Transfer)",
+  ),
+  YF(
+    "Ch. 18: Thermal Properties of Matter (Equations of State; Kinetic-Molecular Model; Heat Capacities)",
+  ),
+  YF(
+    "Ch. 19: The First Law of Thermodynamics (Work and Heat; Thermodynamic Processes; Ideal Gas)",
+  ),
+  YF(
+    "Ch. 20: The Second Law of Thermodynamics (Heat Engines; Carnot Cycle; Entropy)",
+  ),
+  YF(
+    "Ch. 21: Electric Charge and Electric Field (Coulomb's Law; Field Calculations; Dipoles)",
+  ),
+  YF("Ch. 22: Gauss's Law"),
+  YF(
+    "Ch. 23: Electric Potential (Potential Energy; Equipotential Surfaces; Potential Gradient)",
+  ),
+  YF("Ch. 24: Capacitance and Dielectrics"),
+  YF("Ch. 25: Current, Resistance, and Electromotive Force"),
+  YF("Ch. 26: Direct-Current Circuits (Kirchhoff's Rules; R-C Circuits)"),
+  YF("Ch. 27: Magnetic Field and Magnetic Forces"),
+  YF(
+    "Ch. 28: Sources of Magnetic Field (Current Element; Ampere's Law; Magnetic Materials)",
+  ),
+  YF(
+    "Ch. 29: Electromagnetic Induction (Faraday's Law; Lenz's Law; Displacement Current and Maxwell's Equations)",
+  ),
+  YF(
+    "Ch. 30: Inductance (Mutual and Self-Inductance; R-L, L-C and L-R-C Circuits)",
+  ),
+  YF(
+    "Ch. 31: Alternating Current (Phasors; Reactance; Resonance; Transformers)",
+  ),
+  YF(
+    "Ch. 32: Electromagnetic Waves (Maxwell's Equations; Plane and Sinusoidal Waves; Energy and Momentum)",
+  ),
+];
+const YF_OPTICS = [
+  YF(
+    "Ch. 33: The Nature and Propagation of Light (Reflection and Refraction; Polarization; Huygens's Principle)",
+  ),
+  YF(
+    "Ch. 34: Geometric Optics (Mirrors; Refraction at Surfaces; Thin Lenses; Optical Instruments)",
+  ),
+  YF(
+    "Ch. 35–36: Interference; Diffraction (Thin Films; Single Slit; Diffraction Grating; Resolving Power)",
+  ),
+];
+const YF_MODERN = [
+  YF("Ch. 37: Relativity"),
+  YF(
+    "Ch. 38–39: Photons: Light Waves Behaving as Particles; Particles Behaving as Waves",
+  ),
+  YF(
+    "Ch. 40: Quantum Mechanics (Schrödinger Equation; Particle in a Box; Tunneling; Harmonic Oscillator)",
+  ),
+  YF(
+    "Ch. 41: Atomic Structure (Hydrogen Atom; Electron Spin; Exclusion Principle)",
+  ),
+  YF(
+    "Ch. 42: Molecules and Condensed Matter (Molecular Bonds; Energy Bands; Semiconductors)",
+  ),
+  YF("Ch. 43–44: Nuclear Physics; Particle Physics and Cosmology"),
+];
+
 /* ---------- curriculum ----------
    Each section lists its maths and code sessions separately.
    Session IDs are generated and the two strands are woven together evenly. */
@@ -47,8 +164,8 @@ const DATA = [
   {
     n: 1,
     icon: "🧭",
-    title: "Algebra, Calculus, Go & Frontend",
-    gate: "A deployed full-stack app. The Go API from Let's Go Further is wired to a TanStack Start + Tailwind front end. It lists, filters, sorts and paginates records. Sign-up, activation and login work. Actions show or hide by permission. CORS and errors are handled cleanly. It runs on a phone against the deployed API. Croft chapters 1–13 worked through with exercises.",
+    title: "Algebra, Calculus, Mechanics, Go & Frontend",
+    gate: "A deployed full-stack app. The Go API from Let's Go Further is wired to a TanStack Start + Tailwind front end. It lists, filters, sorts and paginates records. Sign-up, activation and login work. Actions show or hide by permission. CORS and errors are handled cleanly. It runs on a phone against the deployed API. Croft chapters 1–13 and Young &amp; Freedman chapters 1–14 (mechanics) worked through with exercises.",
     sections: [
       {
         title: "Phase 1 — Croft pairs with Go",
@@ -110,8 +227,8 @@ const DATA = [
         ],
       },
       {
-        title: "Phase 2 — Croft pairs with the frontend",
-        math: [CR("Ch. 13: Integration")],
+        title: "Phase 2 — Croft and mechanics pair with the frontend",
+        math: [CR("Ch. 13: Integration"), ...YF_MECHANICS.slice(0, 5)],
         code: [
           yt("9aTRnV6g0eQ", "Learn React With This One Project"),
           yt("Hu1dtgK_CkU", "React Query Tutorial 2026 (TanStack v5 + Router)"),
@@ -131,6 +248,7 @@ const DATA = [
       },
       {
         title: "Phase 3 — Finale",
+        math: YF_MECHANICS.slice(5),
         code: [
           lgt(
             "Part 1: Hello World, Integers, Iteration, Arrays &amp; Slices, Structs, Pointers &amp; Errors, Maps",
@@ -359,8 +477,8 @@ const DATA = [
   {
     n: 3,
     icon: "⚙️",
-    title: "Engineering Mathematics & Computer Systems",
-    gate: "Croft complete, and CS:APP labs complete — Data Lab, Bomb Lab, Attack Lab, Cache Lab, Shell Lab, Malloc Lab, Proxy Lab — plus the project work they require.",
+    title: "Engineering Mathematics, Physics & Computer Systems",
+    gate: "Croft complete, Young &amp; Freedman through electromagnetic waves (Ch. 15–32), and CS:APP labs complete — Data Lab, Bomb Lab, Attack Lab, Cache Lab, Shell Lab, Malloc Lab, Proxy Lab — plus the project work they require.",
     sections: [
       {
         title: null,
@@ -401,6 +519,7 @@ const DATA = [
           CR(
             "Ch. 29: Statistics and Probability Distributions II (29.10–29.15): Binomial, Poisson, Uniform, Exponential and Normal Distributions; Reliability Engineering",
           ),
+          ...YF_WAVES_THERMO_EM,
         ],
         code: [
           yt("xND0t1pr3KY", "C Programming Full Course for free ⚙️"),
@@ -451,12 +570,14 @@ const DATA = [
   {
     n: 4,
     icon: "🔬",
-    title: "Mathematical Methods, Compilers & Capstone",
-    gate: "Riley, Hobson & Bence complete, Sandler complete (working C compiler passing the final test suite), both system design courses done, and the capstone documented and published.",
+    title: "Mathematical Methods, Modern Physics, Compilers & Capstone",
+    gate: "Riley, Hobson &amp; Bence and Young &amp; Freedman complete, Sandler complete (working C compiler passing the final test suite), both system design courses done, and the capstone documented and published.",
     sections: [
       {
-        title: "Phase 1 — Riley, Hobson & Bence pairs with Sandler",
+        title:
+          "Phase 1 — Riley, Hobson &amp; Bence and physics pair with Sandler",
         math: [
+          ...YF_OPTICS,
           R(
             "Ch. 1: Preliminary Algebra (Polynomial Equations; Trigonometric Identities; Coordinate Geometry; Partial Fractions; Binomial Expansion; Methods of Proof)",
           ),
@@ -515,6 +636,7 @@ const DATA = [
           R(
             "Ch. 18: Special Functions II (18.6–18.12): Spherical Bessel; Laguerre; Hermite; Hypergeometric; Gamma Function",
           ),
+          ...YF_MODERN,
           R("Ch. 19: Quantum Operators"),
           R(
             "Ch. 20: Partial Differential Equations: General and Particular Solutions",
