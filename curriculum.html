@@ -21,10 +21,11 @@
                 --sub: #5c5f77;
                 --line: #ccd0da;
                 --link: #1e66f5;
+                --go: #179299;
                 --java: #fe640b;
                 --c: #1e66f5;
                 --cpp: #8839ef;
-                --go: #179299;
+                --pg: #df8e1d;
                 color-scheme: light;
                 box-sizing: border-box;
                 padding-top: env(safe-area-inset-top, 0px);
@@ -37,10 +38,11 @@
                     --sub: #a6adc8;
                     --line: #313244;
                     --link: #89b4fa;
+                    --go: #94e2d5;
                     --java: #fab387;
                     --c: #89b4fa;
                     --cpp: #cba6f7;
-                    --go: #94e2d5;
+                    --pg: #f9e2af;
                     color-scheme: dark;
                 }
             }
@@ -50,10 +52,11 @@
                 --sub: #a6adc8;
                 --line: #313244;
                 --link: #89b4fa;
+                --go: #94e2d5;
                 --java: #fab387;
                 --c: #89b4fa;
                 --cpp: #cba6f7;
-                --go: #94e2d5;
+                --pg: #f9e2af;
                 color-scheme: dark;
             }
             html {
@@ -69,7 +72,7 @@
                     serif;
             }
             .wrap {
-                max-width: 54rem;
+                max-width: 56rem;
                 margin: 0 auto;
                 padding: 3rem 1.25rem;
                 display: grid;
@@ -117,6 +120,11 @@
             .sub {
                 color: var(--sub);
             }
+            .goal {
+                border-left: 3px solid var(--pg);
+                padding: 0.1rem 0 0.1rem 0.9rem;
+                margin: 1rem 0;
+            }
             .scroll {
                 overflow-x: auto;
             }
@@ -137,7 +145,7 @@
                 font-weight: 600;
             }
             td:first-child {
-                width: 4.5rem;
+                width: 6.5rem;
                 color: var(--sub);
                 white-space: nowrap;
             }
@@ -166,22 +174,23 @@
     <body>
         <div class="wrap">
             <nav aria-label="Sections">
-                <a href="#start">Start here</a><a href="#java">Java</a
-                ><a href="#c">C</a><a href="#cpp">C++</a><a href="#go">Go</a
-                ><a href="#after">Finishing</a>
+                <a href="#start">Start here</a><a href="#go">Go</a
+                ><a href="#java">Java</a><a href="#c">C</a><a href="#cpp">C++</a
+                ><a href="#play">Playground</a
+                ><a href="#alongside">Alongside</a>
             </nav>
             <main>
                 <section id="start">
                     <h1>Compilers, systems and the web</h1>
-                    <p>
-                        Twenty-eight weeks at 40 hours a week. Four languages,
-                        each learned from a video and then used straight away to
-                        build something.
+                    <p class="goal">
+                        <strong>The goal: Susquehanna, Dublin.</strong>
+                        Everything below feeds one internship application.
                     </p>
-                    <p class="sub">
-                        Dates assume a start on Monday 4 January 2027. Treat
-                        them as a pace to check against, and expect 7 to 8
-                        months with slippage.
+                    <p>
+                        Thirty-four weeks at 40 hours a week, in five phases.
+                        Books do the teaching and each phase ends with something
+                        you built. Week 1 starts Monday 28 December 2026 and the
+                        plan ends Sunday 22 August 2027.
                     </p>
                     <div class="scroll">
                         <table>
@@ -191,9 +200,26 @@
                                 <th>Build</th>
                             </tr>
                             <tr>
-                                <td>1–6</td>
+                                <td>1–3</td>
                                 <td>
-                                    Sedgewick,
+                                    <a
+                                        href="https://quii.gitbook.io/learn-go-with-tests"
+                                        >Learn Go with Tests</a
+                                    >,
+                                    <a href="https://lets-go.alexedwards.net"
+                                        >Let’s Go</a
+                                    >,
+                                    <a
+                                        href="https://lets-go-further.alexedwards.net"
+                                        >Let’s Go Further</a
+                                    >
+                                </td>
+                                <td>A web app and a JSON API in Go</td>
+                            </tr>
+                            <tr>
+                                <td>4–9</td>
+                                <td>
+                                    Head First Java, Sedgewick
                                     <a href="https://algs4.cs.princeton.edu"
                                         >Algorithms</a
                                     >
@@ -206,8 +232,11 @@
                                 </td>
                             </tr>
                             <tr>
-                                <td>7–17</td>
+                                <td>10–20</td>
                                 <td>
+                                    <a href="https://beej.us/guide/bgc"
+                                        >Beej’s Guide to C</a
+                                    >,
                                     <a href="https://csapp.cs.cmu.edu"
                                         >CS:APP</a
                                     >
@@ -216,72 +245,122 @@
                                 <td>clox in C</td>
                             </tr>
                             <tr>
-                                <td>18–25</td>
-                                <td>Sandler, Writing a C Compiler</td>
+                                <td>21–31</td>
+                                <td>
+                                    A Tour of C++, Sandler, Writing a C Compiler
+                                </td>
                                 <td>A C compiler in C++</td>
                             </tr>
                             <tr>
-                                <td>26–28</td>
-                                <td>Let’s Go, Let’s Go Further</td>
-                                <td>A web app and an API in Go</td>
+                                <td>32–34</td>
+                                <td>Let’s Go Further, as reference</td>
+                                <td>A compiler playground in Go</td>
                             </tr>
                         </table>
                     </div>
                     <p>
                         <strong>A normal week.</strong> Seven hours Monday to
-                        Friday, five on Saturday, Sunday off. Spend the first
-                        four hours of a day on the reading and the rest on the
-                        build.
+                        Friday and five on Saturday, with Sunday off. Spend the
+                        first four hours of a day on the reading and the rest on
+                        the build.
                     </p>
                     <p>
                         <strong>When you fall behind.</strong> Drop extra
-                        exercises first. Keep the builds and the labs.
+                        exercises first, and keep the builds and the labs. CI
+                        means Crafting Interpreters chapters.
+                    </p>
+                </section>
+
+                <section id="go" style="--k: var(--go)">
+                    <h2>Go: a web app first</h2>
+                    <p>
+                        Something visible in three weeks. Learn Go with Tests
+                        teaches the language by writing tests first.
+                    </p>
+                    <div class="scroll">
+                        <table>
+                            <tr>
+                                <th>Week</th>
+                                <th>Read</th>
+                                <th>Build</th>
+                            </tr>
+                            <tr>
+                                <td>1 · 28 Dec</td>
+                                <td>
+                                    Learn Go with Tests, the language basics.
+                                    Let’s Go 1–5
+                                </td>
+                                <td>Routing, MySQL, templates</td>
+                            </tr>
+                            <tr>
+                                <td>2 · 4 Jan</td>
+                                <td>
+                                    Learn Go with Tests, testing and
+                                    concurrency. Let’s Go 6–13
+                                </td>
+                                <td>
+                                    Middleware, forms, sessions, auth, tests
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3 · 11 Jan</td>
+                                <td>Let’s Go Further 1–9</td>
+                                <td>JSON API with Postgres, CRUD, filtering</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <p>
+                        Further chapters 10 to 21 wait for phase 5, where the
+                        playground needs them.
                     </p>
                 </section>
 
                 <section id="java" style="--k: var(--java)">
                     <h2>Java: algorithms and jlox</h2>
                     <p>
-                        Start with the
-                        <a href="https://www.youtube.com/watch?v=xTtL8E4LzTQ"
-                            >Java video</a
-                        >. CI means Crafting Interpreters chapters.
+                        Head First Java gets you fluent in the first two weeks.
+                        Skim what you know.
                     </p>
                     <div class="scroll">
                         <table>
                             <tr>
                                 <th>Week</th>
-                                <th>Sedgewick</th>
+                                <th>Read</th>
                                 <th>Build</th>
                             </tr>
                             <tr>
-                                <td>1</td>
-                                <td>Java video, 1.1</td>
+                                <td>4 · 18 Jan</td>
+                                <td>
+                                    Head First Java, first half. Sedgewick 1.1
+                                </td>
                                 <td>CI 1–3</td>
                             </tr>
                             <tr>
-                                <td>2</td>
-                                <td>1.2–1.3</td>
+                                <td>5 · 25 Jan</td>
+                                <td>
+                                    Head First Java, second half. Sedgewick
+                                    1.2–1.3
+                                </td>
                                 <td>CI 4–5: scanning, syntax trees</td>
                             </tr>
                             <tr>
-                                <td>3</td>
-                                <td>1.4–1.5, 2.1–2.2</td>
+                                <td>6 · 1 Feb</td>
+                                <td>Sedgewick 1.4–1.5, 2.1–2.2</td>
                                 <td>CI 6–7: parsing, evaluating</td>
                             </tr>
                             <tr>
-                                <td>4</td>
-                                <td>2.3–2.5, 3.1–3.2</td>
+                                <td>7 · 8 Feb</td>
+                                <td>Sedgewick 2.3–2.5, 3.1–3.2</td>
                                 <td>CI 8–9: state, control flow</td>
                             </tr>
                             <tr>
-                                <td>5</td>
-                                <td>3.3–3.5, 4.1–4.2</td>
+                                <td>8 · 15 Feb</td>
+                                <td>Sedgewick 3.3–3.5, 4.1–4.2</td>
                                 <td>CI 10–11: functions, binding</td>
                             </tr>
                             <tr>
-                                <td>6</td>
-                                <td>4.3–4.4, chapter 5, skim 6</td>
+                                <td>9 · 22 Feb</td>
+                                <td>Sedgewick 4.3–4.4, chapter 5, skim 6</td>
                                 <td>CI 12–13: classes, inheritance</td>
                             </tr>
                         </table>
@@ -295,71 +374,68 @@
                 <section id="c" style="--k: var(--c)">
                     <h2>C: systems and clox</h2>
                     <p>
-                        Start with the
-                        <a href="https://www.youtube.com/watch?v=xND0t1pr3KY"
-                            >C video</a
-                        >.
+                        Beej’s Guide to C comes first, over the first two weeks.
                     </p>
                     <div class="scroll">
                         <table>
                             <tr>
                                 <th>Week</th>
-                                <th>CS:APP</th>
+                                <th>Read</th>
                                 <th>Build</th>
                             </tr>
                             <tr>
-                                <td>7</td>
-                                <td>C video, chapter 1</td>
+                                <td>10 · 1 Mar</td>
+                                <td>Beej, first half. CS:APP 1</td>
                                 <td>CI 14–15: bytecode, VM</td>
                             </tr>
                             <tr>
-                                <td>8</td>
-                                <td>2, Data Lab</td>
+                                <td>11 · 8 Mar</td>
+                                <td>Beej, second half. CS:APP 2, Data Lab</td>
                                 <td>CI 16–17</td>
                             </tr>
                             <tr>
-                                <td>9</td>
-                                <td>3.1–3.6</td>
+                                <td>12 · 15 Mar</td>
+                                <td>CS:APP 3.1–3.6</td>
                                 <td>CI 18–19: values, strings</td>
                             </tr>
                             <tr>
-                                <td>10</td>
-                                <td>3.7–3.12, Bomb Lab</td>
+                                <td>13 · 22 Mar</td>
+                                <td>CS:APP 3.7–3.12, Bomb Lab</td>
                                 <td>CI 20: hash tables</td>
                             </tr>
                             <tr>
-                                <td>11</td>
-                                <td>Attack Lab, 4 (skim 4.3–4.5)</td>
+                                <td>14 · 29 Mar</td>
+                                <td>Attack Lab, CS:APP 4 (skim 4.3–4.5)</td>
                                 <td>CI 21–22: variables</td>
                             </tr>
                             <tr>
-                                <td>12</td>
-                                <td>5–6, Cache Lab</td>
+                                <td>15 · 5 Apr</td>
+                                <td>CS:APP 5–6, Cache Lab</td>
                                 <td>CI 23: jumps</td>
                             </tr>
                             <tr>
-                                <td>13</td>
-                                <td>7: linking</td>
+                                <td>16 · 12 Apr</td>
+                                <td>CS:APP 7: linking</td>
                                 <td>CI 24: calls</td>
                             </tr>
                             <tr>
-                                <td>14</td>
-                                <td>8, Shell Lab</td>
+                                <td>17 · 19 Apr</td>
+                                <td>CS:APP 8, Shell Lab</td>
                                 <td>CI 25: closures</td>
                             </tr>
                             <tr>
-                                <td>15</td>
-                                <td>9.1–9.8</td>
+                                <td>18 · 26 Apr</td>
+                                <td>CS:APP 9.1–9.8</td>
                                 <td>CI 26: garbage collection</td>
                             </tr>
                             <tr>
-                                <td>16</td>
-                                <td>9.9–9.11, Malloc Lab</td>
+                                <td>19 · 3 May</td>
+                                <td>CS:APP 9.9–9.11, Malloc Lab</td>
                                 <td>CI 27–28</td>
                             </tr>
                             <tr>
-                                <td>17</td>
-                                <td>10–12, Proxy Lab if time</td>
+                                <td>20 · 10 May</td>
+                                <td>CS:APP 10–12, Proxy Lab if time</td>
                                 <td>CI 29–30</td>
                             </tr>
                         </table>
@@ -373,109 +449,135 @@
                 <section id="cpp" style="--k: var(--cpp)">
                     <h2>C++: your own C compiler</h2>
                     <p>
-                        Start with the
-                        <a href="https://www.youtube.com/watch?v=-TkoO8Z07hI"
-                            >C++ video</a
-                        >. Use <code>std::variant</code> for syntax tree and IR
-                        nodes, <code>std::unique_ptr</code> for ownership, and
-                        run the book’s test suite after every chapter.
+                        Sandler’s book is not a code-along. It explains each
+                        stage and supplies a test suite, and you write the
+                        compiler yourself. Use <code>std::variant</code> for
+                        tree and IR nodes, <code>std::unique_ptr</code> for
+                        ownership, and commit each time the tests pass.
                     </p>
                     <div class="scroll">
                         <table>
                             <tr>
                                 <th>Week</th>
-                                <th>Sandler chapters</th>
+                                <th>Read</th>
                                 <th>What you add</th>
                             </tr>
                             <tr>
-                                <td>18</td>
-                                <td>C++ video, 1</td>
+                                <td>21 · 17 May</td>
+                                <td>A Tour of C++, language. Sandler 1</td>
                                 <td>A minimal compiler</td>
                             </tr>
                             <tr>
-                                <td>19</td>
-                                <td>2–5</td>
-                                <td>Operators and local variables</td>
+                                <td>22 · 24 May</td>
+                                <td>A Tour of C++, library. Sandler 2–3</td>
+                                <td>Unary and binary operators</td>
                             </tr>
                             <tr>
-                                <td>20</td>
-                                <td>6–9</td>
-                                <td>Control flow and functions</td>
+                                <td>23 · 31 May</td>
+                                <td>Sandler 4–5</td>
+                                <td>Logic, local variables</td>
                             </tr>
                             <tr>
-                                <td>21</td>
-                                <td>10–12</td>
-                                <td>Storage classes, long, unsigned</td>
+                                <td>24 · 7 Jun</td>
+                                <td>Sandler 6–8</td>
+                                <td>If, scopes, loops</td>
                             </tr>
                             <tr>
-                                <td>22</td>
-                                <td>13–14</td>
-                                <td>Floating point and pointers</td>
+                                <td>25 · 14 Jun</td>
+                                <td>Sandler 9–10</td>
+                                <td>Functions, file scope. Part I done</td>
                             </tr>
                             <tr>
-                                <td>23</td>
-                                <td>15–17</td>
-                                <td>Arrays, strings, dynamic memory</td>
+                                <td>26 · 21 Jun</td>
+                                <td>Sandler 11–12</td>
+                                <td>Long and unsigned integers</td>
                             </tr>
                             <tr>
-                                <td>24</td>
-                                <td>18</td>
+                                <td>27 · 28 Jun</td>
+                                <td>Sandler 13</td>
+                                <td>Floating point</td>
+                            </tr>
+                            <tr>
+                                <td>28 · 5 Jul</td>
+                                <td>Sandler 14–15</td>
+                                <td>Pointers, arrays</td>
+                            </tr>
+                            <tr>
+                                <td>29 · 12 Jul</td>
+                                <td>Sandler 16–17</td>
+                                <td>Strings, dynamic memory</td>
+                            </tr>
+                            <tr>
+                                <td>30 · 19 Jul</td>
+                                <td>Sandler 18</td>
                                 <td>Structures</td>
                             </tr>
                             <tr>
-                                <td>25</td>
-                                <td>19–20</td>
+                                <td>31 · 26 Jul</td>
+                                <td>Sandler 19, then 20 if time</td>
                                 <td>Optimisation, register allocation</td>
                             </tr>
                         </table>
                     </div>
                     <p>
-                        If week 25 arrives early in the book, finish Part II
-                        well and leave optimisation for later.
+                        Have the compiler print every stage as JSON from chapter
+                        1, since the playground needs it. If you slip, push
+                        chapters 19 and 20 until after the playground.
                     </p>
                 </section>
 
-                <section id="go" style="--k: var(--go)">
-                    <h2>Go: the web</h2>
+                <section id="play" style="--k: var(--go)">
+                    <h2>The playground</h2>
                     <p>
-                        Start with the
-                        <a href="https://www.youtube.com/watch?v=un6ZyFkqFKo"
-                            >Go video</a
-                        >. This is the tightest stretch, so add a week if you
-                        need it.
+                        Paste in a C program and see tokens, syntax tree, TACKY,
+                        optimised TACKY, assembly and the output side by side.
                     </p>
                     <div class="scroll">
                         <table>
                             <tr>
                                 <th>Week</th>
-                                <th>Chapters</th>
-                                <th>What you add</th>
+                                <th>Work</th>
                             </tr>
                             <tr>
-                                <td>26</td>
-                                <td>Go video, Let’s Go 1–8</td>
-                                <td>Routing, MySQL, templates, sessions</td>
+                                <td>32 · 2 Aug</td>
+                                <td>
+                                    Go backend that runs your compiler in a
+                                    Docker sandbox: no network, a timeout and
+                                    memory limits. Use Further 10–11 and 18
+                                </td>
                             </tr>
                             <tr>
-                                <td>27</td>
-                                <td>Let’s Go 9–15, Further 1–8</td>
-                                <td>Auth, testing, JSON, CRUD</td>
+                                <td>33 · 9 Aug</td>
+                                <td>Front end showing every stage</td>
                             </tr>
                             <tr>
-                                <td>28</td>
-                                <td>Further 9–21</td>
-                                <td>Rate limits, permissions, deployment</td>
+                                <td>34 · 16 Aug</td>
+                                <td>
+                                    Tests, README, a short write-up, and deploy
+                                    it
+                                </td>
                             </tr>
                         </table>
                     </div>
                 </section>
 
-                <section id="after">
-                    <h2>Finishing</h2>
+                <section id="alongside">
+                    <h2>Alongside, every week</h2>
+                    <p>Saturdays, about five hours:</p>
                     <p>
-                        You should have two interpreters, a C compiler, a web
-                        app and a deployed API. Put each in its own repository
-                        with a short note on what you would change.
+                        <strong>LeetCode</strong> for roughly half: six NeetCode
+                        150 problems a week from week 4, following Sedgewick’s
+                        topics.
+                    </p>
+                    <p>
+                        <strong>Maths</strong> for the rest:
+                        <em>Counting &amp; Probability</em> from Art of Problem
+                        Solving and a few minutes of mental arithmetic daily.
+                        Susquehanna’s interviews test both.
+                    </p>
+                    <p>
+                        Put each finished project in its own repository with a
+                        short note on what you would change.
                     </p>
                 </section>
             </main>
